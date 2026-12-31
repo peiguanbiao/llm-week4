@@ -1,0 +1,2107 @@
+{
+  "created_at": "2026-12-31T15:34:36",
+  "label": "test50_parent_child",
+  "retrieval": "three-way RRF: parent-vector top20 + parent-BM25 top20 + child-record BM25 (best per parent)",
+  "results": [
+    {
+      "id": "T001",
+      "category": "answerable",
+      "question": "库表要素编号BE10036的名称和类型分别是什么？",
+      "answer": "库表要素编号BE10036的名称是“测算数”，类型是Currency [2]。",
+      "retrieved_ids": [
+        "chunk-0187",
+        "chunk-0106",
+        "chunk-0181"
+      ],
+      "vector_rank": [
+        6,
+        null,
+        null
+      ],
+      "keyword_rank": [
+        6,
+        1,
+        18
+      ],
+      "child_rank": [
+        17,
+        1,
+        2
+      ],
+      "best_child_ids": [
+        "r01215",
+        "r00676",
+        "r01178"
+      ],
+      "rrf_scores": [
+        0.04329,
+        0.032787,
+        0.02895
+      ],
+      "usage": {
+        "prompt_tokens": 1961,
+        "completion_tokens": 19,
+        "total_tokens": 1980
+      },
+      "error": null
+    },
+    {
+      "id": "T002",
+      "category": "answerable",
+      "question": "在“所属省份”代码表中，代码19对应哪个省份？",
+      "answer": "在“所属省份”代码表中，代码19对应广东省 [1]。",
+      "retrieved_ids": [
+        "chunk-0311",
+        "chunk-0260",
+        "chunk-0259"
+      ],
+      "vector_rank": [
+        9,
+        13,
+        16
+      ],
+      "keyword_rank": [
+        2,
+        10,
+        12
+      ],
+      "child_rank": [
+        1,
+        24,
+        26
+      ],
+      "best_child_ids": [
+        "r04670",
+        "r02981",
+        "r02980"
+      ],
+      "rrf_scores": [
+        0.047015,
+        0.039889,
+        0.038675
+      ],
+      "usage": {
+        "prompt_tokens": 1956,
+        "completion_tokens": 72,
+        "total_tokens": 2028
+      },
+      "error": null
+    },
+    {
+      "id": "T003",
+      "category": "answerable",
+      "question": "VD11028“验收结果”代码表中，代码2对应的名称是什么？",
+      "answer": "根据资料1，VD11028“验收结果”代码表中，代码2对应的名称是“不通过”[1]。",
+      "retrieved_ids": [
+        "chunk-0294",
+        "chunk-0221",
+        "chunk-0174"
+      ],
+      "vector_rank": [
+        14,
+        13,
+        null
+      ],
+      "keyword_rank": [
+        2,
+        3,
+        1
+      ],
+      "child_rank": [
+        1,
+        2,
+        3
+      ],
+      "best_child_ids": [
+        "r04024",
+        "r01622",
+        "r01128"
+      ],
+      "rrf_scores": [
+        0.046036,
+        0.045701,
+        0.032266
+      ],
+      "usage": {
+        "prompt_tokens": 2136,
+        "completion_tokens": 25,
+        "total_tokens": 2161
+      },
+      "error": null
+    },
+    {
+      "id": "T004",
+      "category": "answerable",
+      "question": "在收入来源代码表中，代码“02”对应的名称是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“收入来源代码表”这一名称，也没有代码“02”对应的名称信息。资料中实际出现的相近名称是“收入指标类型名称”（值域为VD10022收入指标类型名称列）[1]和“收入日报报表种类”（值域为VD14003报表种类代码表的代码列）[2]，但均未给出具体代码及对应名称，无法确认与“收入来源代码表”的关系。",
+      "retrieved_ids": [
+        "chunk-0123",
+        "chunk-0124",
+        "chunk-0125"
+      ],
+      "vector_rank": [
+        10,
+        4,
+        11
+      ],
+      "keyword_rank": [
+        1,
+        11,
+        9
+      ],
+      "child_rank": [
+        5,
+        23,
+        24
+      ],
+      "best_child_ids": [
+        "r00827",
+        "r00833",
+        "r00841"
+      ],
+      "rrf_scores": [
+        0.046064,
+        0.041758,
+        0.040482
+      ],
+      "usage": {
+        "prompt_tokens": 2071,
+        "completion_tokens": 101,
+        "total_tokens": 2172
+      },
+      "error": null
+    },
+    {
+      "id": "T005",
+      "category": "answerable",
+      "question": "财政区划代码中，省全辖汇总代码的3、4位是什么？",
+      "answer": "根据资料，财政区划代码中省全辖汇总代码的3、4位为99（如河北省全辖汇总139900000）[2]。",
+      "retrieved_ids": [
+        "chunk-0260",
+        "chunk-0259",
+        "chunk-0004"
+      ],
+      "vector_rank": [
+        3,
+        11,
+        6
+      ],
+      "keyword_rank": [
+        2,
+        1,
+        4
+      ],
+      "child_rank": [
+        2,
+        1,
+        10
+      ],
+      "best_child_ids": [
+        "r02980",
+        "r02979",
+        "r00027"
+      ],
+      "rrf_scores": [
+        0.048131,
+        0.046871,
+        0.045062
+      ],
+      "usage": {
+        "prompt_tokens": 1935,
+        "completion_tokens": 33,
+        "total_tokens": 1968
+      },
+      "error": null
+    },
+    {
+      "id": "T006",
+      "category": "answerable",
+      "question": "库表要素“预算年度”的英文短名和类型及长度分别是什么？",
+      "answer": "根据资料1，库表要素“预算年度”（库表要素编号 BE00029）的英文短名为 FiscalYear，类型及长度为 NString(4) [1]。",
+      "retrieved_ids": [
+        "chunk-0005",
+        "chunk-0121",
+        "chunk-0120"
+      ],
+      "vector_rank": [
+        3,
+        1,
+        13
+      ],
+      "keyword_rank": [
+        1,
+        10,
+        3
+      ],
+      "child_rank": [
+        1,
+        8,
+        7
+      ],
+      "best_child_ids": [
+        "r00039",
+        "r00802",
+        "r00797"
+      ],
+      "rrf_scores": [
+        0.04866,
+        0.045385,
+        0.044497
+      ],
+      "usage": {
+        "prompt_tokens": 2072,
+        "completion_tokens": 37,
+        "total_tokens": 2109
+      },
+      "error": null
+    },
+    {
+      "id": "T007",
+      "category": "answerable",
+      "question": "VD11036 上报期间类型中，代码3对应的名称是什么？",
+      "answer": "根据资料1，VD11036 上报期间类型中，代码3对应的名称是“半年期间”[1]。",
+      "retrieved_ids": [
+        "chunk-0295",
+        "chunk-0294",
+        "chunk-0160"
+      ],
+      "vector_rank": [
+        1,
+        14,
+        19
+      ],
+      "keyword_rank": [
+        3,
+        5,
+        1
+      ],
+      "child_rank": [
+        1,
+        1,
+        3
+      ],
+      "best_child_ids": [
+        "r04069",
+        "r04069",
+        "r01040"
+      ],
+      "rrf_scores": [
+        0.04866,
+        0.045292,
+        0.044925
+      ],
+      "usage": {
+        "prompt_tokens": 2060,
+        "completion_tokens": 24,
+        "total_tokens": 2084
+      },
+      "error": null
+    },
+    {
+      "id": "T008",
+      "category": "answerable",
+      "question": "涉密数据在密级对等或更高密级的网络、系统或单机中产生、存储或处理时，严禁出现什么情况？",
+      "answer": "涉密数据应在密级对等或更高密级的网络、系统或单机中产生、存储或处理，严禁高密低流，不能流转到低于涉密信息密级的网络、系统或单机中 [1][2]。",
+      "retrieved_ids": [
+        "chunk-0348",
+        "chunk-0347",
+        "chunk-0351"
+      ],
+      "vector_rank": [
+        1,
+        5,
+        2
+      ],
+      "keyword_rank": [
+        2,
+        1,
+        3
+      ],
+      "child_rank": [
+        1,
+        1,
+        2
+      ],
+      "best_child_ids": [
+        "r05647",
+        "r05647",
+        "r05691"
+      ],
+      "rrf_scores": [
+        0.048916,
+        0.048172,
+        0.048131
+      ],
+      "usage": {
+        "prompt_tokens": 1999,
+        "completion_tokens": 52,
+        "total_tokens": 2051
+      },
+      "error": null
+    },
+    {
+      "id": "T009",
+      "category": "answerable",
+      "question": "代码集编码VD11024对应的代码集名称是什么？",
+      "answer": "代码集编码VD11024对应的代码集名称是“操作方向” [1]。",
+      "retrieved_ids": [
+        "chunk-0221",
+        "chunk-0213",
+        "chunk-0222"
+      ],
+      "vector_rank": [
+        7,
+        13,
+        20
+      ],
+      "keyword_rank": [
+        2,
+        5,
+        7
+      ],
+      "child_rank": [
+        1,
+        12,
+        98
+      ],
+      "best_child_ids": [
+        "r01618",
+        "r01439",
+        "r01642"
+      ],
+      "rrf_scores": [
+        0.047448,
+        0.042972,
+        0.033754
+      ],
+      "usage": {
+        "prompt_tokens": 2233,
+        "completion_tokens": 18,
+        "total_tokens": 2251
+      },
+      "error": null
+    },
+    {
+      "id": "T010",
+      "category": "answerable",
+      "question": "在结算方式代码表中，代码为6的结算方式名称是什么？",
+      "answer": "根据资料2，在VD11001结算方式代码表中，代码为6的结算方式名称是“转账支票（限额）”[2]。",
+      "retrieved_ids": [
+        "chunk-0163",
+        "chunk-0289",
+        "chunk-0161"
+      ],
+      "vector_rank": [
+        7,
+        18,
+        4
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        4
+      ],
+      "child_rank": [
+        1,
+        3,
+        40
+      ],
+      "best_child_ids": [
+        "r01060",
+        "r03828",
+        "r01050"
+      ],
+      "rrf_scores": [
+        0.047712,
+        0.044823,
+        0.04125
+      ],
+      "usage": {
+        "prompt_tokens": 1978,
+        "completion_tokens": 30,
+        "total_tokens": 2008
+      },
+      "error": null
+    },
+    {
+      "id": "T011",
+      "category": "answerable",
+      "question": "在地方政府债务类型代码表中，代码21121对应的名称是什么？",
+      "answer": "根据现有资料无法确定答案。资料中仅列出了“地方政府债务类型代码”这一要素（值域为VD08116地方政府债务类型表的代码列）[2]，但未包含该代码表的具体代码与名称对应内容，因此无法查到代码21121对应的名称。",
+      "retrieved_ids": [
+        "chunk-0035",
+        "chunk-0034",
+        "chunk-0037"
+      ],
+      "vector_rank": [
+        3,
+        4,
+        2
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        4
+      ],
+      "child_rank": [
+        5,
+        3,
+        13
+      ],
+      "best_child_ids": [
+        "r00251",
+        "r00244",
+        "r00266"
+      ],
+      "rrf_scores": [
+        0.047651,
+        0.047627,
+        0.045453
+      ],
+      "usage": {
+        "prompt_tokens": 1882,
+        "completion_tokens": 58,
+        "total_tokens": 1940
+      },
+      "error": null
+    },
+    {
+      "id": "T012",
+      "category": "answerable",
+      "question": "库表要素“下发核实机构”的英文短名是什么，其要素说明中列出的机构代码有哪些？",
+      "answer": "根据资料3，“下发核实机构”的英文短名是 VerifyDept [3]；其要素说明中列出的机构代码为：1-单位，2-部门，3-监管局，4-下级财政 [3]。",
+      "retrieved_ids": [
+        "chunk-0010",
+        "chunk-0192",
+        "chunk-0159"
+      ],
+      "vector_rank": [
+        3,
+        14,
+        null
+      ],
+      "keyword_rank": [
+        4,
+        6,
+        1
+      ],
+      "child_rank": [
+        8,
+        42,
+        1
+      ],
+      "best_child_ids": [
+        "r00088",
+        "r01255",
+        "r01033"
+      ],
+      "rrf_scores": [
+        0.046204,
+        0.038469,
+        0.032787
+      ],
+      "usage": {
+        "prompt_tokens": 2009,
+        "completion_tokens": 50,
+        "total_tokens": 2059
+      },
+      "error": null
+    },
+    {
+      "id": "T013",
+      "category": "answerable",
+      "question": "一体化系统数据库运维由哪一级财政部门统一负责？",
+      "answer": "一体化系统数据库运维由省级财政部门统一负责，下级财政部门不得直接对数据库进行增删改等写操作；下级财政部门确有增删改等需要的，应向省级财政部门提出申请并审核批准后，由省级财政部门统一进行维护。[1]",
+      "retrieved_ids": [
+        "chunk-0342",
+        "chunk-0339",
+        "chunk-0340"
+      ],
+      "vector_rank": [
+        4,
+        2,
+        1
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        3
+      ],
+      "child_rank": [
+        1,
+        2,
+        3
+      ],
+      "best_child_ids": [
+        "r05601",
+        "r05586",
+        "r05588"
+      ],
+      "rrf_scores": [
+        0.048412,
+        0.048387,
+        0.048139
+      ],
+      "usage": {
+        "prompt_tokens": 1725,
+        "completion_tokens": 52,
+        "total_tokens": 1777
+      },
+      "error": null
+    },
+    {
+      "id": "T014",
+      "category": "answerable",
+      "question": "库表要素“被投资单位股票代码”的英文短名是什么？",
+      "answer": "库表要素“被投资单位股票代码”的英文短名是 InvestedAgencyStockNo [1]。",
+      "retrieved_ids": [
+        "chunk-0055",
+        "chunk-0189",
+        "chunk-0001"
+      ],
+      "vector_rank": [
+        2,
+        1,
+        5
+      ],
+      "keyword_rank": [
+        1,
+        4,
+        6
+      ],
+      "child_rank": [
+        1,
+        11,
+        14
+      ],
+      "best_child_ids": [
+        "r00359",
+        "r01232",
+        "r00006"
+      ],
+      "rrf_scores": [
+        0.048916,
+        0.046103,
+        0.04405
+      ],
+      "usage": {
+        "prompt_tokens": 1995,
+        "completion_tokens": 24,
+        "total_tokens": 2019
+      },
+      "error": null
+    },
+    {
+      "id": "T015",
+      "category": "answerable",
+      "question": "省级财政部门在数据库集中部署方面负责什么？",
+      "answer": "省级财政部门负责本地区一体化系统数据库的统建统管和集中部署，用于一体化系统运行的数据库服务器全部集中在省级进行集中管理，省级以下财政部门不再单独部署和管理 [1]。在实现省本级集中部署和生产数据来源唯一的基础上，省级财政部门可根据财政区划及预算单位体量、系统运行情况等因素，按业务或区域对数据库进行合理拆分和部署，原则上按区域拆分的数据库数量不得超过本地区地级市数量 [1]。",
+      "retrieved_ids": [
+        "chunk-0340",
+        "chunk-0342",
+        "chunk-0338"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        6
+      ],
+      "keyword_rank": [
+        1,
+        4,
+        2
+      ],
+      "child_rank": [
+        1,
+        4,
+        3
+      ],
+      "best_child_ids": [
+        "r05588",
+        "r05601",
+        "r05572"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.047379,
+        0.047154
+      ],
+      "usage": {
+        "prompt_tokens": 1740,
+        "completion_tokens": 98,
+        "total_tokens": 1838
+      },
+      "error": null
+    },
+    {
+      "id": "T016",
+      "category": "answerable",
+      "question": "库表要素“退付原因”的英文短名是什么？",
+      "answer": "库表要素“退付原因”的英文短名是 PayBackReason [1][2]。",
+      "retrieved_ids": [
+        "chunk-0132",
+        "chunk-0131",
+        "chunk-0133"
+      ],
+      "vector_rank": [
+        2,
+        4,
+        3
+      ],
+      "keyword_rank": [
+        2,
+        1,
+        3
+      ],
+      "child_rank": [
+        1,
+        1,
+        8
+      ],
+      "best_child_ids": [
+        "r00880",
+        "r00880",
+        "r00888"
+      ],
+      "rrf_scores": [
+        0.048652,
+        0.048412,
+        0.046452
+      ],
+      "usage": {
+        "prompt_tokens": 1988,
+        "completion_tokens": 21,
+        "total_tokens": 2009
+      },
+      "error": null
+    },
+    {
+      "id": "T017",
+      "category": "answerable",
+      "question": "“工资卡开户银行名称”这一库表要素的类型及长度是什么？",
+      "answer": "“工资卡开户银行名称”的类型及长度为 GBString(180) [1]。",
+      "retrieved_ids": [
+        "chunk-0025",
+        "chunk-0026",
+        "chunk-0134"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        3
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        7
+      ],
+      "child_rank": [
+        1,
+        7,
+        11
+      ],
+      "best_child_ids": [
+        "r00181",
+        "r00184",
+        "r00897"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.047183,
+        0.044883
+      ],
+      "usage": {
+        "prompt_tokens": 1896,
+        "completion_tokens": 18,
+        "total_tokens": 1914
+      },
+      "error": null
+    },
+    {
+      "id": "T018",
+      "category": "answerable",
+      "question": "代码集编码VD12011对应的代码集名称是什么？",
+      "answer": "代码集编码VD12011对应的代码集名称是“财政总会计盈余结余差异类型” [1]。",
+      "retrieved_ids": [
+        "chunk-0225",
+        "chunk-0213",
+        "chunk-0214"
+      ],
+      "vector_rank": [
+        15,
+        13,
+        null
+      ],
+      "keyword_rank": [
+        1,
+        5,
+        2
+      ],
+      "child_rank": [
+        1,
+        12,
+        3
+      ],
+      "best_child_ids": [
+        "r01709",
+        "r01439",
+        "r01464"
+      ],
+      "rrf_scores": [
+        0.04612,
+        0.042972,
+        0.032002
+      ],
+      "usage": {
+        "prompt_tokens": 2163,
+        "completion_tokens": 24,
+        "total_tokens": 2187
+      },
+      "error": null
+    },
+    {
+      "id": "T019",
+      "category": "answerable",
+      "question": "库表要素编号BE10044对应的名称和英文短名分别是什么？",
+      "answer": "库表要素编号BE10044对应的名称是“地方政府债券项目标识代码”，英文短名是“BondsProcatCode” [1]。",
+      "retrieved_ids": [
+        "chunk-0107",
+        "chunk-0001",
+        "chunk-0119"
+      ],
+      "vector_rank": [
+        6,
+        8,
+        20
+      ],
+      "keyword_rank": [
+        5,
+        13,
+        20
+      ],
+      "child_rank": [
+        5,
+        6,
+        45
+      ],
+      "best_child_ids": [
+        "r00684",
+        "r00004",
+        "r00783"
+      ],
+      "rrf_scores": [
+        0.045921,
+        0.043556,
+        0.034524
+      ],
+      "usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 31,
+        "total_tokens": 2075
+      },
+      "error": null
+    },
+    {
+      "id": "T020",
+      "category": "answerable",
+      "question": "代码集编码VD08114对应的代码集名称是什么？",
+      "answer": "代码集编码VD08114对应的代码集名称是“还本方式”[1]。",
+      "retrieved_ids": [
+        "chunk-0217",
+        "chunk-0213",
+        "chunk-0222"
+      ],
+      "vector_rank": [
+        3,
+        6,
+        7
+      ],
+      "keyword_rank": [
+        2,
+        6,
+        9
+      ],
+      "child_rank": [
+        1,
+        12,
+        98
+      ],
+      "best_child_ids": [
+        "r01526",
+        "r01439",
+        "r01642"
+      ],
+      "rrf_scores": [
+        0.048395,
+        0.044192,
+        0.035747
+      ],
+      "usage": {
+        "prompt_tokens": 2154,
+        "completion_tokens": 18,
+        "total_tokens": 2172
+      },
+      "error": null
+    },
+    {
+      "id": "T021",
+      "category": "answerable",
+      "question": "库表要素“是否可计价”的要素说明是什么？",
+      "answer": "库表要素“是否可计价”（编号BE03200）的要素说明是：文物文化资产价值是否可计量 [1]。",
+      "retrieved_ids": [
+        "chunk-0074",
+        "chunk-0063",
+        "chunk-0052"
+      ],
+      "vector_rank": [
+        13,
+        3,
+        4
+      ],
+      "keyword_rank": [
+        1,
+        6,
+        12
+      ],
+      "child_rank": [
+        1,
+        12,
+        14
+      ],
+      "best_child_ids": [
+        "r00484",
+        "r00402",
+        "r00347"
+      ],
+      "rrf_scores": [
+        0.046486,
+        0.044913,
+        0.043027
+      ],
+      "usage": {
+        "prompt_tokens": 1946,
+        "completion_tokens": 28,
+        "total_tokens": 1974
+      },
+      "error": null
+    },
+    {
+      "id": "T022",
+      "category": "answerable",
+      "question": "库表要素“监控方式”的英文短名是什么？",
+      "answer": "库表要素“监控方式”的英文短名是 FiType [1]。",
+      "retrieved_ids": [
+        "chunk-0176",
+        "chunk-0001",
+        "chunk-0293"
+      ],
+      "vector_rank": [
+        8,
+        3,
+        13
+      ],
+      "keyword_rank": [
+        1,
+        6,
+        4
+      ],
+      "child_rank": [
+        2,
+        4,
+        1
+      ],
+      "best_child_ids": [
+        "r01140",
+        "r00006",
+        "r03970"
+      ],
+      "rrf_scores": [
+        0.047228,
+        0.04665,
+        0.045717
+      ],
+      "usage": {
+        "prompt_tokens": 2063,
+        "completion_tokens": 17,
+        "total_tokens": 2080
+      },
+      "error": null
+    },
+    {
+      "id": "T023",
+      "category": "answerable",
+      "question": "在归档状态代码表中，代码“20”对应的名称和说明分别是什么？",
+      "answer": "根据现有资料无法确定答案。资料1中仅列出“归档状态”要素（BE14076）的值域为“VD12014归档状态代码表的代码列”[1]，但未提供该代码表的具体内容，因此无法得知代码“20”对应的名称和说明。",
+      "retrieved_ids": [
+        "chunk-0202",
+        "chunk-0186",
+        "chunk-0196"
+      ],
+      "vector_rank": [
+        4,
+        3,
+        1
+      ],
+      "keyword_rank": [
+        1,
+        4,
+        9
+      ],
+      "child_rank": [
+        2,
+        6,
+        9
+      ],
+      "best_child_ids": [
+        "r01347",
+        "r01210",
+        "r01291"
+      ],
+      "rrf_scores": [
+        0.048147,
+        0.04665,
+        0.045379
+      ],
+      "usage": {
+        "prompt_tokens": 2054,
+        "completion_tokens": 59,
+        "total_tokens": 2113
+      },
+      "error": null
+    },
+    {
+      "id": "T024",
+      "category": "answerable",
+      "question": "VD08101“单位经费保障方式”中，代码4对应的名称是什么？",
+      "answer": "根据资料1，VD08101“单位经费保障方式”中代码4对应的名称是“自收自支”，说明为“不靠财政供应经费的预算单位” [1]。",
+      "retrieved_ids": [
+        "chunk-0262",
+        "chunk-0013",
+        "chunk-0269"
+      ],
+      "vector_rank": [
+        3,
+        5,
+        6
+      ],
+      "keyword_rank": [
+        2,
+        1,
+        9
+      ],
+      "child_rank": [
+        1,
+        3,
+        15
+      ],
+      "best_child_ids": [
+        "r03020",
+        "r00105",
+        "r03307"
+      ],
+      "rrf_scores": [
+        0.048395,
+        0.047651,
+        0.042978
+      ],
+      "usage": {
+        "prompt_tokens": 1959,
+        "completion_tokens": 40,
+        "total_tokens": 1999
+      },
+      "error": null
+    },
+    {
+      "id": "T025",
+      "category": "answerable",
+      "question": "库表要素编号BE14030对应的名称是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未出现库表要素编号BE14030及其对应名称。[1][2][3]",
+      "retrieved_ids": [
+        "chunk-0123",
+        "chunk-0139",
+        "chunk-0132"
+      ],
+      "vector_rank": [
+        null,
+        null,
+        null
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        3
+      ],
+      "child_rank": [
+        1,
+        5,
+        9
+      ],
+      "best_child_ids": [
+        "r00827",
+        "r00925",
+        "r00881"
+      ],
+      "rrf_scores": [
+        0.032787,
+        0.031514,
+        0.030366
+      ],
+      "usage": {
+        "prompt_tokens": 2001,
+        "completion_tokens": 28,
+        "total_tokens": 2029
+      },
+      "error": null
+    },
+    {
+      "id": "T026",
+      "category": "answerable",
+      "question": "阶段性项目的实施周期原则上不超过多少年？",
+      "answer": "阶段性项目的实施周期原则上不超过5年，同级财政部门另有规定的除外。[1][2]",
+      "retrieved_ids": [
+        "chunk-0279",
+        "chunk-0278",
+        "chunk-0102"
+      ],
+      "vector_rank": [
+        1,
+        11,
+        12
+      ],
+      "keyword_rank": [
+        2,
+        1,
+        4
+      ],
+      "child_rank": [
+        1,
+        1,
+        2
+      ],
+      "best_child_ids": [
+        "r03601",
+        "r03601",
+        "r00645"
+      ],
+      "rrf_scores": [
+        0.048916,
+        0.046871,
+        0.045643
+      ],
+      "usage": {
+        "prompt_tokens": 1843,
+        "completion_tokens": 19,
+        "total_tokens": 1862
+      },
+      "error": null
+    },
+    {
+      "id": "T027",
+      "category": "answerable",
+      "question": "旬代码中，代码2对应的名称和说明分别是什么？",
+      "answer": "根据资料2，VD00003 旬代码表中，代码2对应的名称是“中旬”，说明是“每月的11日至20日” [2]。",
+      "retrieved_ids": [
+        "chunk-0002",
+        "chunk-0227",
+        "chunk-0123"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        null
+      ],
+      "keyword_rank": [
+        4,
+        17,
+        1
+      ],
+      "child_rank": [
+        5,
+        2,
+        1
+      ],
+      "best_child_ids": [
+        "r00016",
+        "r01757",
+        "r00827"
+      ],
+      "rrf_scores": [
+        0.047403,
+        0.045245,
+        0.032787
+      ],
+      "usage": {
+        "prompt_tokens": 2053,
+        "completion_tokens": 34,
+        "total_tokens": 2087
+      },
+      "error": null
+    },
+    {
+      "id": "T028",
+      "category": "answerable",
+      "question": "库表要素“上年代码”的要素说明是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“上年代码”这一库表要素名称，也没有其要素说明。资料中实际出现的相近名称是“年初数上年数调整原因分类”（英文短名 ChangeType，值域为 VD15016 年初数上年数调整原因分类代码表的代码列）[2]，但资料未说明它与“上年代码”的关系，不能视为同一概念。",
+      "retrieved_ids": [
+        "chunk-0075",
+        "chunk-0210",
+        "chunk-0001"
+      ],
+      "vector_rank": [
+        19,
+        12,
+        4
+      ],
+      "keyword_rank": [
+        2,
+        3,
+        10
+      ],
+      "child_rank": [
+        2,
+        6,
+        11
+      ],
+      "best_child_ids": [
+        "r00494",
+        "r01406",
+        "r00009"
+      ],
+      "rrf_scores": [
+        0.044916,
+        0.044913,
+        0.043995
+      ],
+      "usage": {
+        "prompt_tokens": 2015,
+        "completion_tokens": 88,
+        "total_tokens": 2103
+      },
+      "error": null
+    },
+    {
+      "id": "T029",
+      "category": "answerable",
+      "question": "库表要素“权属人”的英文短名和类型及长度分别是什么？",
+      "answer": "库表要素“权属人”的英文短名是 Owner，类型及长度为 GBString(300) [1]。",
+      "retrieved_ids": [
+        "chunk-0067",
+        "chunk-0001",
+        "chunk-0042"
+      ],
+      "vector_rank": [
+        3,
+        1,
+        10
+      ],
+      "keyword_rank": [
+        2,
+        5,
+        3
+      ],
+      "child_rank": [
+        1,
+        3,
+        5
+      ],
+      "best_child_ids": [
+        "r00428",
+        "r00006",
+        "r00291"
+      ],
+      "rrf_scores": [
+        0.048395,
+        0.047651,
+        0.045543
+      ],
+      "usage": {
+        "prompt_tokens": 1976,
+        "completion_tokens": 26,
+        "total_tokens": 2002
+      },
+      "error": null
+    },
+    {
+      "id": "T030",
+      "category": "answerable",
+      "question": "库表要素“运营期限”的英文短名和类型分别是什么？",
+      "answer": "根据资料1，库表要素“运营期限”（库表要素编号 BE10011）的英文短名为 OperatPeriod，类型为 NString(8) [1]。",
+      "retrieved_ids": [
+        "chunk-0103",
+        "chunk-0001",
+        "chunk-0203"
+      ],
+      "vector_rank": [
+        12,
+        15,
+        6
+      ],
+      "keyword_rank": [
+        2,
+        4,
+        13
+      ],
+      "child_rank": [
+        1,
+        2,
+        3
+      ],
+      "best_child_ids": [
+        "r00651",
+        "r00006",
+        "r01360"
+      ],
+      "rrf_scores": [
+        0.046411,
+        0.045087,
+        0.044723
+      ],
+      "usage": {
+        "prompt_tokens": 1931,
+        "completion_tokens": 37,
+        "total_tokens": 1968
+      },
+      "error": null
+    },
+    {
+      "id": "T031",
+      "category": "answerable",
+      "question": "在VD02012变更状态代码表中，代码3对应的名称是什么？",
+      "answer": "在VD02012变更状态代码表中，代码3对应的名称是“删除”[1]。",
+      "retrieved_ids": [
+        "chunk-0244",
+        "chunk-0313",
+        "chunk-0186"
+      ],
+      "vector_rank": [
+        7,
+        1,
+        11
+      ],
+      "keyword_rank": [
+        2,
+        14,
+        8
+      ],
+      "child_rank": [
+        1,
+        7,
+        6
+      ],
+      "best_child_ids": [
+        "r02598",
+        "r04796",
+        "r01209"
+      ],
+      "rrf_scores": [
+        0.047448,
+        0.044832,
+        0.043942
+      ],
+      "usage": {
+        "prompt_tokens": 2068,
+        "completion_tokens": 19,
+        "total_tokens": 2087
+      },
+      "error": null
+    },
+    {
+      "id": "T032",
+      "category": "answerable",
+      "question": "库表要素“累计折旧/摊销”的要素说明是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未出现名称为“累计折旧/摊销”的库表要素，因此没有其要素说明。资料中实际出现的相近名称有：“折旧/摊销状态名称”（资产折旧/摊销状态，为政府会计准则制度中的折旧/摊销状态名称）[1]、“折旧/摊销状态代码”[1]、“月折旧/摊销额”（资产月折旧/摊销的金额）[1]、“已提折旧/摊销月数”（资产已经计提折旧（摊销）的月数）[1]、“折旧/摊销方法”（资产进行折旧/摊销的方法代码）[3]、“折旧/摊销方法名称”[3]，以及“净值”（由资产原值-累计折旧/摊销自动计算赋值）[2]。其中“累计折旧/摊销”仅作为“净值”计算说明中的表述出现，并非独立的库表要素名称。",
+      "retrieved_ids": [
+        "chunk-0061",
+        "chunk-0050",
+        "chunk-0053"
+      ],
+      "vector_rank": [
+        1,
+        7,
+        2
+      ],
+      "keyword_rank": [
+        3,
+        2,
+        4
+      ],
+      "child_rank": [
+        3,
+        2,
+        8
+      ],
+      "best_child_ids": [
+        "r00390",
+        "r00333",
+        "r00349"
+      ],
+      "rrf_scores": [
+        0.048139,
+        0.047183,
+        0.04646
+      ],
+      "usage": {
+        "prompt_tokens": 1811,
+        "completion_tokens": 185,
+        "total_tokens": 1996
+      },
+      "error": null
+    },
+    {
+      "id": "T033",
+      "category": "answerable",
+      "question": "《预算管理一体化系统技术标准》变更申请数据库表变更明细表（附表3）中，表变更说明在新增和修改时分别应说明什么？",
+      "answer": "根据资料，表变更说明在新增时应说明表的功能与作用，修改时应说明修改的原因 [1][2]。",
+      "retrieved_ids": [
+        "chunk-0363",
+        "chunk-0362",
+        "chunk-0364"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        4
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        3
+      ],
+      "child_rank": [
+        1,
+        1,
+        2
+      ],
+      "best_child_ids": [
+        "r05763",
+        "r05763",
+        "r05764"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.048652,
+        0.047627
+      ],
+      "usage": {
+        "prompt_tokens": 1630,
+        "completion_tokens": 25,
+        "total_tokens": 1655
+      },
+      "error": null
+    },
+    {
+      "id": "T034",
+      "category": "answerable",
+      "question": "库表要素“起分销日”的要素说明是什么？",
+      "answer": "库表要素“起分销日”（编号BE12084）的要素说明是：承销商开始分销债券的日期 [1]。",
+      "retrieved_ids": [
+        "chunk-0137",
+        "chunk-0005",
+        "chunk-0136"
+      ],
+      "vector_rank": [
+        1,
+        4,
+        17
+      ],
+      "keyword_rank": [
+        1,
+        4,
+        2
+      ],
+      "child_rank": [
+        1,
+        4,
+        1
+      ],
+      "best_child_ids": [
+        "r00909",
+        "r00036",
+        "r00909"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.046875,
+        0.045509
+      ],
+      "usage": {
+        "prompt_tokens": 2071,
+        "completion_tokens": 29,
+        "total_tokens": 2100
+      },
+      "error": null
+    },
+    {
+      "id": "T035",
+      "category": "answerable",
+      "question": "地方政府债务信息要素中，序号为20的要素名称是什么？",
+      "answer": "根据资料1，序号为20的要素名称是“资金用途”[1]。",
+      "retrieved_ids": [
+        "chunk-0036",
+        "chunk-0034",
+        "chunk-0037"
+      ],
+      "vector_rank": [
+        1,
+        4,
+        3
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        5
+      ],
+      "child_rank": [
+        6,
+        2,
+        1
+      ],
+      "best_child_ids": [
+        "r00257",
+        "r00245",
+        "r00266"
+      ],
+      "rrf_scores": [
+        0.047938,
+        0.047883,
+        0.047651
+      ],
+      "usage": {
+        "prompt_tokens": 1867,
+        "completion_tokens": 17,
+        "total_tokens": 1884
+      },
+      "error": null
+    },
+    {
+      "id": "T036",
+      "category": "answerable",
+      "question": "代码21123对应的债券名称是什么？",
+      "answer": "根据【资料1】，代码21123对应的名称是“棚改专项债券”[1]。",
+      "retrieved_ids": [
+        "chunk-0265",
+        "chunk-0301",
+        "chunk-0300"
+      ],
+      "vector_rank": [
+        1,
+        3,
+        7
+      ],
+      "keyword_rank": [
+        7,
+        4,
+        3
+      ],
+      "child_rank": [
+        1,
+        4,
+        2
+      ],
+      "best_child_ids": [
+        "r03125",
+        "r04259",
+        "r04249"
+      ],
+      "rrf_scores": [
+        0.047712,
+        0.047123,
+        0.046927
+      ],
+      "usage": {
+        "prompt_tokens": 1791,
+        "completion_tokens": 19,
+        "total_tokens": 1810
+      },
+      "error": null
+    },
+    {
+      "id": "T037",
+      "category": "answerable",
+      "question": "库表要素“兑付日”的要素说明是什么？",
+      "answer": "库表要素“兑付日”（编号BE13138）的要素说明是：债券到期兑付的日期 [1]。",
+      "retrieved_ids": [
+        "chunk-0180",
+        "chunk-0158",
+        "chunk-0157"
+      ],
+      "vector_rank": [
+        5,
+        14,
+        9
+      ],
+      "keyword_rank": [
+        1,
+        5,
+        9
+      ],
+      "child_rank": [
+        1,
+        5,
+        9
+      ],
+      "best_child_ids": [
+        "r01165",
+        "r01027",
+        "r01021"
+      ],
+      "rrf_scores": [
+        0.048172,
+        0.044283,
+        0.043478
+      ],
+      "usage": {
+        "prompt_tokens": 1974,
+        "completion_tokens": 27,
+        "total_tokens": 2001
+      },
+      "error": null
+    },
+    {
+      "id": "T038",
+      "category": "answerable",
+      "question": "库表要素“发行场所”的英文短名是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“发行场所”这一库表要素名称，因此无法给出其英文短名。资料中实际出现的相近名称包括“发行人名称”（英文短名 IssuerName）[2]、“发行确认状态”（IsIssueComplete）[2]、“发行计划类型代码”（PlanTypeCode）[2]、“发行计划类型名称”（PlanTypeName）[2]等，但均非“发行场所”。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0140",
+        "chunk-0137"
+      ],
+      "vector_rank": [
+        7,
+        11,
+        15
+      ],
+      "keyword_rank": [
+        6,
+        7,
+        10
+      ],
+      "child_rank": [
+        2,
+        11,
+        10
+      ],
+      "best_child_ids": [
+        "r00006",
+        "r00928",
+        "r00913"
+      ],
+      "rrf_scores": [
+        0.046206,
+        0.043094,
+        0.041905
+      ],
+      "usage": {
+        "prompt_tokens": 2005,
+        "completion_tokens": 97,
+        "total_tokens": 2102
+      },
+      "error": null
+    },
+    {
+      "id": "T039",
+      "category": "answerable",
+      "question": "库表要素“建筑面积”的要素说明是什么？",
+      "answer": "库表要素“建筑面积”（编号BE03020，英文短名StructureArea）的要素说明是：建筑物各层水平面积的总和 [1][2]。",
+      "retrieved_ids": [
+        "chunk-0045",
+        "chunk-0044",
+        "chunk-0046"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        3
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        4
+      ],
+      "child_rank": [
+        1,
+        1,
+        8
+      ],
+      "best_child_ids": [
+        "r00304",
+        "r00304",
+        "r00313"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.048652,
+        0.046204
+      ],
+      "usage": {
+        "prompt_tokens": 1788,
+        "completion_tokens": 34,
+        "total_tokens": 1822
+      },
+      "error": null
+    },
+    {
+      "id": "T040",
+      "category": "answerable",
+      "question": "资产信息卡分类代码的英文短名是什么？",
+      "answer": "资产信息卡分类代码的英文短名是 FixedAssetCategoryCode [1]。",
+      "retrieved_ids": [
+        "chunk-0049",
+        "chunk-0224",
+        "chunk-0312"
+      ],
+      "vector_rank": [
+        1,
+        4,
+        9
+      ],
+      "keyword_rank": [
+        1,
+        4,
+        3
+      ],
+      "child_rank": [
+        2,
+        3,
+        1
+      ],
+      "best_child_ids": [
+        "r00325",
+        "r01688",
+        "r04736"
+      ],
+      "rrf_scores": [
+        0.048916,
+        0.047123,
+        0.046759
+      ],
+      "usage": {
+        "prompt_tokens": 2007,
+        "completion_tokens": 17,
+        "total_tokens": 2024
+      },
+      "error": null
+    },
+    {
+      "id": "T041",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统上线前需要完成几次压力测试？",
+      "answer": "根据现有资料无法确定答案。资料中仅提到应用系统上线前应通过安全测试（包括源代码审计、安全合规性检查、漏洞扫描、渗透测试等）以及等级保护或分级保护测评 [1]，但未提及“压力测试”及其次数要求。",
+      "retrieved_ids": [
+        "chunk-0336",
+        "chunk-0337",
+        "chunk-0330"
+      ],
+      "vector_rank": [
+        3,
+        7,
+        2
+      ],
+      "keyword_rank": [
+        1,
+        4,
+        11
+      ],
+      "child_rank": [
+        6,
+        5,
+        16
+      ],
+      "best_child_ids": [
+        "r05561",
+        "r05570",
+        "r05491"
+      ],
+      "rrf_scores": [
+        0.047418,
+        0.045935,
+        0.043371
+      ],
+      "usage": {
+        "prompt_tokens": 1598,
+        "completion_tokens": 57,
+        "total_tokens": 1655
+      },
+      "error": null
+    },
+    {
+      "id": "T042",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统正式运行支持的最大并发用户数是多少？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“最大并发用户数”或任何具体的并发用户数指标；资料仅提及系统应满足“高可用、高性能、可伸缩、可扩展、安全性、敏捷性等实际需要”[1]，以及“支持分布式数据库，具备在不中断业务的情况下实现资源横向扩展的能力”[2]，但均未给出正式运行支持的最大并发用户数。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0330",
+        "chunk-0338"
+      ],
+      "vector_rank": [
+        3,
+        5,
+        4
+      ],
+      "keyword_rank": [
+        3,
+        1,
+        11
+      ],
+      "child_rank": [
+        5,
+        15,
+        18
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05491",
+        "r05576"
+      ],
+      "rrf_scores": [
+        0.047131,
+        0.045111,
+        0.04253
+      ],
+      "usage": {
+        "prompt_tokens": 1693,
+        "completion_tokens": 84,
+        "total_tokens": 1777
+      },
+      "error": null
+    },
+    {
+      "id": "T043",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统每年必须开展几次应急演练？",
+      "answer": "根据现有资料无法确定答案。资料中未出现关于“应急演练”及其开展次数的任何规定，缺少相关应急演练要求的内容。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0336",
+        "chunk-0330"
+      ],
+      "vector_rank": [
+        3,
+        4,
+        5
+      ],
+      "keyword_rank": [
+        2,
+        1,
+        11
+      ],
+      "child_rank": [
+        5,
+        17,
+        15
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05567",
+        "r05491"
+      ],
+      "rrf_scores": [
+        0.047387,
+        0.045005,
+        0.042802
+      ],
+      "usage": {
+        "prompt_tokens": 1597,
+        "completion_tokens": 30,
+        "total_tokens": 1627
+      },
+      "error": null
+    },
+    {
+      "id": "T044",
+      "category": "unanswerable",
+      "question": "预算单位公务卡单笔消费限额是多少元？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“公务卡”或“公务卡单笔消费限额”的相关内容，也没有给出任何消费限额的数值。资料中实际出现的相近名称是“支付方式”（如国库集中支付、实拨方式、单位资金支付）[3]和“账户类别”（如国库单一账户、零余额账户）[1]，均与公务卡消费限额无关。",
+      "retrieved_ids": [
+        "chunk-0255",
+        "chunk-0152",
+        "chunk-0290"
+      ],
+      "vector_rank": [
+        6,
+        1,
+        16
+      ],
+      "keyword_rank": [
+        8,
+        14,
+        13
+      ],
+      "child_rank": [
+        30,
+        50,
+        26
+      ],
+      "best_child_ids": [
+        "r02888",
+        "r00993",
+        "r03860"
+      ],
+      "rrf_scores": [
+        0.040969,
+        0.038998,
+        0.038484
+      ],
+      "usage": {
+        "prompt_tokens": 1772,
+        "completion_tokens": 87,
+        "total_tokens": 1859
+      },
+      "error": null
+    },
+    {
+      "id": "T045",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统于哪一年首次上线？",
+      "answer": "根据现有资料无法确定答案。资料中未提及预算管理一体化系统首次上线的年份，仅涉及系统建设、部署及应用要求等内容[1][2][3]。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0330",
+        "chunk-0336"
+      ],
+      "vector_rank": [
+        3,
+        2,
+        13
+      ],
+      "keyword_rank": [
+        8,
+        11,
+        2
+      ],
+      "child_rank": [
+        5,
+        15,
+        17
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05491",
+        "r05567"
+      ],
+      "rrf_scores": [
+        0.045964,
+        0.043547,
+        0.042815
+      ],
+      "usage": {
+        "prompt_tokens": 1596,
+        "completion_tokens": 36,
+        "total_tokens": 1632
+      },
+      "error": null
+    },
+    {
+      "id": "T046",
+      "category": "unanswerable",
+      "question": "省级财政部门应当在多少个工作日内批复用款计划？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“用款计划批复时限”或“工作日”等相关内容，无法确定省级财政部门批复用款计划的具体时限要求。",
+      "retrieved_ids": [
+        "chunk-0342",
+        "chunk-0341",
+        "chunk-0337"
+      ],
+      "vector_rank": [
+        5,
+        4,
+        1
+      ],
+      "keyword_rank": [
+        3,
+        1,
+        7
+      ],
+      "child_rank": [
+        1,
+        4,
+        5
+      ],
+      "best_child_ids": [
+        "r05601",
+        "r05598",
+        "r05572"
+      ],
+      "rrf_scores": [
+        0.047651,
+        0.047643,
+        0.046703
+      ],
+      "usage": {
+        "prompt_tokens": 1666,
+        "completion_tokens": 37,
+        "total_tokens": 1703
+      },
+      "error": null
+    },
+    {
+      "id": "T047",
+      "category": "unanswerable",
+      "question": "一体化系统的数据备份至少需要保留多少年？",
+      "answer": "根据现有资料无法确定答案。资料中仅提到省级财政部门应建立数据的分类分级保护机制，包括数据备份、数据容灾、防篡改、防破坏、防泄漏等 [2]，但未明确说明数据备份的保留年限。",
+      "retrieved_ids": [
+        "chunk-0340",
+        "chunk-0341",
+        "chunk-0351"
+      ],
+      "vector_rank": [
+        1,
+        6,
+        11
+      ],
+      "keyword_rank": [
+        3,
+        2,
+        5
+      ],
+      "child_rank": [
+        1,
+        3,
+        2
+      ],
+      "best_child_ids": [
+        "r05590",
+        "r05598",
+        "r05696"
+      ],
+      "rrf_scores": [
+        0.04866,
+        0.047154,
+        0.045598
+      ],
+      "usage": {
+        "prompt_tokens": 1789,
+        "completion_tokens": 52,
+        "total_tokens": 1841
+      },
+      "error": null
+    },
+    {
+      "id": "T048",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统项目验收需要提交几份验收报告？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“项目验收”或“验收报告”的相关内容，也未规定验收报告需提交的份数。资料中实际涉及的是部署及应用要求（如省级财政部门负责统建统管和集中部署）[1]、系统总体要求[2]以及全国数据汇总标准和外部接口标准[3]等内容，均与验收报告份数无关。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0330",
+        "chunk-0356"
+      ],
+      "vector_rank": [
+        6,
+        1,
+        10
+      ],
+      "keyword_rank": [
+        3,
+        10,
+        9
+      ],
+      "child_rank": [
+        5,
+        15,
+        16
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05491",
+        "r05740"
+      ],
+      "rrf_scores": [
+        0.046409,
+        0.044012,
+        0.041936
+      ],
+      "usage": {
+        "prompt_tokens": 1665,
+        "completion_tokens": 84,
+        "total_tokens": 1749
+      },
+      "error": null
+    },
+    {
+      "id": "T049",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统必须使用哪个品牌的国产数据库？",
+      "answer": "根据现有资料无法确定答案。资料仅要求“满足国家及地方相关国产化要求，以及自主可控要求”，并“支持分布式数据库”[2]，但未明确指定必须使用哪个品牌的国产数据库。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0330",
+        "chunk-0336"
+      ],
+      "vector_rank": [
+        5,
+        2,
+        14
+      ],
+      "keyword_rank": [
+        2,
+        7,
+        1
+      ],
+      "child_rank": [
+        8,
+        13,
+        12
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05491",
+        "r05567"
+      ],
+      "rrf_scores": [
+        0.04622,
+        0.044753,
+        0.043796
+      ],
+      "usage": {
+        "prompt_tokens": 1597,
+        "completion_tokens": 44,
+        "total_tokens": 1641
+      },
+      "error": null
+    },
+    {
+      "id": "T050",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统的系统管理员应当多长时间修改一次密码？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“系统管理员”“密码修改周期”等相关内容，也未规定任何密码管理要求。资料1仅涉及一体化系统建设的基本原则（规范性、先进性、实时性）、适用范围和集中部署要求，资料2、3仅涉及《标准》变更申请模板及数据库表变更明细，均与密码修改周期无关。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0358",
+        "chunk-0363"
+      ],
+      "vector_rank": [
+        6,
+        8,
+        12
+      ],
+      "keyword_rank": [
+        4,
+        8,
+        1
+      ],
+      "child_rank": [
+        5,
+        1,
+        7
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05751",
+        "r05763"
+      ],
+      "rrf_scores": [
+        0.046161,
+        0.045805,
+        0.045208
+      ],
+      "usage": {
+        "prompt_tokens": 1662,
+        "completion_tokens": 76,
+        "total_tokens": 1738
+      },
+      "error": null
+    }
+  ]
+}

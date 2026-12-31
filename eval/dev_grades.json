@@ -1,0 +1,23 @@
+{
+  "note": "人工逐题判定，不是自动评分器。content=correct 表示回答覆盖参考答案的关键事实；citation=correct 表示回答中每个 [n] 都指向确实包含该句依据的 chunk。D05/D06/D09 是检索 miss 导致的错误拒答，回答本身没有乱编，但对可回答题来说仍不算答对。",
+  "baseline_label": "baseline_v0",
+  "prompt_rule5_label": "prompt_rule5_dev",
+  "answerable_ids": ["D01", "D02", "D03", "D04", "D05", "D06", "D07", "D08", "D09", "D10", "D11"],
+  "items": [
+    {"id": "D01", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D02", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D03", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "wrong", "note": "引用 [1]=chunk-0256，但一般定义和单位/财政零余额账户在 [3]=chunk-0255"}},
+    {"id": "D04", "baseline": {"content": "correct", "citation": "wrong", "note": "引用 [1]=chunk-0256，但单位/财政零余额账户定义在 [3]=chunk-0255"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D05", "baseline": {"content": "incorrect_refusal", "citation": "not_applicable", "note": "检索 miss，chunk-0290 不在 top-3"}, "prompt_rule5": {"content": "incorrect_refusal", "citation": "not_applicable", "note": "同 baseline"}},
+    {"id": "D06", "baseline": {"content": "incorrect_refusal", "citation": "not_applicable", "note": "检索 miss，chunk-0333 不在 top-3"}, "prompt_rule5": {"content": "incorrect_refusal", "citation": "not_applicable", "note": "同 baseline"}},
+    {"id": "D07", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D08", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D09", "baseline": {"content": "incorrect_refusal", "citation": "not_applicable", "note": "检索 miss，chunk-0347 不在 top-3"}, "prompt_rule5": {"content": "incorrect_refusal", "citation": "not_applicable", "note": "同 baseline"}},
+    {"id": "D10", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D11", "baseline": {"content": "correct", "citation": "correct"}, "prompt_rule5": {"content": "correct", "citation": "correct"}},
+    {"id": "D12", "category": "unanswerable", "baseline": {"refusal": "correct"}, "prompt_rule5": {"refusal": "correct"}},
+    {"id": "D13", "category": "unanswerable", "baseline": {"refusal": "correct"}, "prompt_rule5": {"refusal": "correct"}},
+    {"id": "D14", "category": "unanswerable", "baseline": {"refusal": "correct"}, "prompt_rule5": {"refusal": "correct"}},
+    {"id": "D15", "category": "boundary", "baseline": {"boundary": "correct"}, "prompt_rule5": {"boundary": "correct", "note": "此前用“预算单位零余额账户是什么？”这一未入集的问法，baseline 曾错误说“即单位零余额账户”；加入规则5后该问法正确拒答。"}}
+  ]
+}

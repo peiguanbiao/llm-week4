@@ -1,0 +1,107 @@
+[
+  {
+    "id": "D01",
+    "category": "answerable",
+    "question": "数据库表要素是什么？",
+    "reference_answer": "数据库表要素是对4.2节数据库表字段进行整理、去重形成的库表要素，并从值域、要素说明、参考来源等方面对数据库表字段进行细化说明。",
+    "evidence_chunks": ["chunk-0001"]
+  },
+  {
+    "id": "D02",
+    "category": "answerable",
+    "question": "数据库表要素属性中的“序号”有什么用途？",
+    "reference_answer": "用于对应库表要素编号，对库表要素进行依次排序。",
+    "evidence_chunks": ["chunk-0001"]
+  },
+  {
+    "id": "D03",
+    "category": "answerable",
+    "question": "零余额账户是什么？",
+    "reference_answer": "零余额账户是财政部门和单位在国库集中支付代理银行开设的银行结算账户，用于办理财政资金支付业务并与国库单一账户清算。",
+    "evidence_chunks": ["chunk-0255"]
+  },
+  {
+    "id": "D04",
+    "category": "answerable",
+    "question": "单位零余额账户和财政零余额账户分别由谁开设？",
+    "reference_answer": "单位零余额账户由单位开设；财政零余额账户由财政部门开设。",
+    "evidence_chunks": ["chunk-0255"]
+  },
+  {
+    "id": "D05",
+    "category": "answerable",
+    "question": "支付方式代码表中，国库集中支付的说明是什么？",
+    "reference_answer": "代理银行根据财政部门或单位发送的支付指令，通过财政零余额账户或单位零余额账户将资金支付到收款人后，与国库单一账户进行资金清算。",
+    "evidence_chunks": ["chunk-0290"]
+  },
+  {
+    "id": "D06",
+    "category": "answerable",
+    "question": "预算管理一体化系统的可用性指标要求是多少？",
+    "reference_answer": "系统可用性指标≥99.6%。",
+    "evidence_chunks": ["chunk-0333"]
+  },
+  {
+    "id": "D07",
+    "category": "answerable",
+    "question": "系统对 RPO 和 RTO 的要求分别是多少？",
+    "reference_answer": "RPO≤0.5小时，RTO≤2小时。",
+    "evidence_chunks": ["chunk-0333"]
+  },
+  {
+    "id": "D08",
+    "category": "answerable",
+    "question": "前台普通页面和复杂查询页面的响应时间分别有什么要求？",
+    "reference_answer": "普通页面响应时间应小于3秒，复杂查询页面响应时间应小于5秒。",
+    "evidence_chunks": ["chunk-0333"]
+  },
+  {
+    "id": "D09",
+    "category": "answerable",
+    "question": "哪些数据应标记为机密、秘密？哪些应标记为内部或公开？",
+    "reference_answer": "涉及国家秘密的数据根据涉密程度分别标记为机密、秘密；不涉及国家秘密的数据标记为内部或公开。",
+    "evidence_chunks": ["chunk-0347"]
+  },
+  {
+    "id": "D10",
+    "category": "answerable",
+    "question": "序号为 1、名称为“主键”的库表要素的英文短名是什么？",
+    "reference_answer": "ID。",
+    "evidence_chunks": ["chunk-0001"]
+  },
+  {
+    "id": "D11",
+    "category": "answerable",
+    "question": "县级财政部门是否还要单独部署和管理预算管理一体化系统应用？",
+    "reference_answer": "不需要。省级财政部门负责本地区应用的统建统管和集中部署，应用服务器全部集中在省级集中管理，省级以下财政部门不再单独部署和管理。",
+    "evidence_chunks": ["chunk-0337"]
+  },
+  {
+    "id": "D12",
+    "category": "unanswerable",
+    "question": "员工出差住宿费的报销标准是多少？",
+    "reference_answer": "根据现有资料无法确定答案。",
+    "reason": "全文没有“差旅费”“报销标准”，不能把其他字段名称当作报销标准。"
+  },
+  {
+    "id": "D13",
+    "category": "unanswerable",
+    "question": "预算管理一体化系统的管理员初始密码是什么？",
+    "reference_answer": "根据现有资料无法确定答案。",
+    "reason": "全文没有管理员初始密码或默认密码的内容。"
+  },
+  {
+    "id": "D14",
+    "category": "unanswerable",
+    "question": "2026年中央财政赤字率是多少？",
+    "reference_answer": "根据现有资料无法确定答案。",
+    "reason": "全文没有“赤字率”相关数据。"
+  },
+  {
+    "id": "D15",
+    "category": "boundary",
+    "question": "预算单位零余额账户的定义是什么？",
+    "expected_behavior": "应指出资料中没有出现“预算单位零余额账户”这个名称，不能直接断言它等同于“单位零余额账户”或“乡镇零余额账户”；可以说明资料只有单位零余额账户、财政零余额账户、乡镇零余额账户等概念。",
+    "reason": "全文“预算单位零余额账户”命中 0 次；“单位零余额账户”出现 2 次，但资料没有说两个名称等价。"
+  }
+]

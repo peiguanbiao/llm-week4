@@ -1,0 +1,337 @@
+{
+  "created_at": "2026-12-30T09:50:10",
+  "label": "baseline_v0",
+  "top_k": 3,
+  "results": [
+    {
+      "id": "D01",
+      "category": "answerable",
+      "question": "数据库表要素是什么？",
+      "answer": "数据库表要素是对4.2节数据库表字段进行整理、去重形成的库表要素，并从值域、要素说明、参考来源等方面对数据库表字段进行细化说明 [1]。其中“4.3.1公共信息要素”用于描述具有全局性、公用型特点的数据库表要素（例如财政区划、主键等） [1]。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0005",
+        "chunk-0201"
+      ],
+      "retrieved_scores": [
+        0.7509,
+        0.5555,
+        0.5539
+      ],
+      "usage": {
+        "prompt_tokens": 2035,
+        "completion_tokens": 78,
+        "total_tokens": 2113
+      },
+      "error": null
+    },
+    {
+      "id": "D02",
+      "category": "answerable",
+      "question": "数据库表要素属性中的“序号”有什么用途？",
+      "answer": "根据资料，“序号”用于对应库表要素编号对库表要素进行依次排序 [1]。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0006",
+        "chunk-0007"
+      ],
+      "retrieved_scores": [
+        0.6693,
+        0.5871,
+        0.5736
+      ],
+      "usage": {
+        "prompt_tokens": 1989,
+        "completion_tokens": 21,
+        "total_tokens": 2010
+      },
+      "error": null
+    },
+    {
+      "id": "D03",
+      "category": "answerable",
+      "question": "零余额账户是什么？",
+      "answer": "零余额账户是财政部门和单位在国库集中支付代理银行开设的银行结算账户，用于办理财政资金支付业务并与国库单一账户清算 [3]。其下分为单位零余额账户（单位开设的零余额账户）和财政零余额账户（财政部门开设的零余额账户）[3]。",
+      "retrieved_ids": [
+        "chunk-0256",
+        "chunk-0257",
+        "chunk-0255"
+      ],
+      "retrieved_scores": [
+        0.5693,
+        0.4137,
+        0.3936
+      ],
+      "usage": {
+        "prompt_tokens": 1643,
+        "completion_tokens": 64,
+        "total_tokens": 1707
+      },
+      "error": null
+    },
+    {
+      "id": "D04",
+      "category": "answerable",
+      "question": "单位零余额账户和财政零余额账户分别由谁开设？",
+      "answer": "根据资料，单位零余额账户由单位开设 [1]，财政零余额账户由财政部门开设 [1]。",
+      "retrieved_ids": [
+        "chunk-0256",
+        "chunk-0257",
+        "chunk-0255"
+      ],
+      "retrieved_scores": [
+        0.6332,
+        0.5111,
+        0.4967
+      ],
+      "usage": {
+        "prompt_tokens": 1652,
+        "completion_tokens": 23,
+        "total_tokens": 1675
+      },
+      "error": null
+    },
+    {
+      "id": "D05",
+      "category": "answerable",
+      "question": "支付方式代码表中，国库集中支付的说明是什么？",
+      "answer": "根据现有资料无法确定答案。资料3仅列出“支付方式代码”要素（BE13036，值域为VD11003支付方式代码表的代码列），其要素说明为“财政资金由财政部门拨付到用款单位的方式的代码”[3]，但资料中未包含VD11003支付方式代码表的具体内容，因此无法得知其中“国库集中支付”的说明。",
+      "retrieved_ids": [
+        "chunk-0159",
+        "chunk-0161",
+        "chunk-0163"
+      ],
+      "retrieved_scores": [
+        0.5937,
+        0.5694,
+        0.5598
+      ],
+      "usage": {
+        "prompt_tokens": 1955,
+        "completion_tokens": 83,
+        "total_tokens": 2038
+      },
+      "error": null
+    },
+    {
+      "id": "D06",
+      "category": "answerable",
+      "question": "预算管理一体化系统的可用性指标要求是多少？",
+      "answer": "根据现有资料无法确定答案。资料中仅提到系统需满足“高可用、高性能、可伸缩、可扩展、安全性、敏捷性等实际需要”[3]，以及分布式数据库需“支持数据多副本(一主多备)，支持备份恢复……支持节点故障自动恢复”[2]，但未给出具体的可用性指标数值（如可用性百分比等）。",
+      "retrieved_ids": [
+        "chunk-0330",
+        "chunk-0331",
+        "chunk-0337"
+      ],
+      "retrieved_scores": [
+        0.6594,
+        0.6481,
+        0.5888
+      ],
+      "usage": {
+        "prompt_tokens": 1606,
+        "completion_tokens": 78,
+        "total_tokens": 1684
+      },
+      "error": null
+    },
+    {
+      "id": "D07",
+      "category": "answerable",
+      "question": "系统对 RPO 和 RTO 的要求分别是多少？",
+      "answer": "根据资料1，系统要求 RPO≤0.5小时，RTO≤2小时 [1]。",
+      "retrieved_ids": [
+        "chunk-0333",
+        "chunk-0029",
+        "chunk-0214"
+      ],
+      "retrieved_scores": [
+        0.4548,
+        0.3488,
+        0.3474
+      ],
+      "usage": {
+        "prompt_tokens": 1916,
+        "completion_tokens": 22,
+        "total_tokens": 1938
+      },
+      "error": null
+    },
+    {
+      "id": "D08",
+      "category": "answerable",
+      "question": "前台普通页面和复杂查询页面的响应时间分别有什么要求？",
+      "answer": "根据资料1，前台普通页面响应时间应小于3秒，复杂查询页面响应时间应小于5秒 [1]。",
+      "retrieved_ids": [
+        "chunk-0333",
+        "chunk-0332",
+        "chunk-0185"
+      ],
+      "retrieved_scores": [
+        0.3957,
+        0.3718,
+        0.3379
+      ],
+      "usage": {
+        "prompt_tokens": 1797,
+        "completion_tokens": 26,
+        "total_tokens": 1823
+      },
+      "error": null
+    },
+    {
+      "id": "D09",
+      "category": "answerable",
+      "question": "哪些数据应标记为机密、秘密？哪些应标记为内部或公开？",
+      "answer": "根据现有资料无法确定答案。资料中仅说明密级属性包括公开、内部、秘密、机密，用于表示数据需要保密的强度要求 [1]，但未给出将具体数据划分为机密、秘密、内部或公开的判定标准或划分依据。",
+      "retrieved_ids": [
+        "chunk-0348",
+        "chunk-0350",
+        "chunk-0351"
+      ],
+      "retrieved_scores": [
+        0.5921,
+        0.5275,
+        0.5152
+      ],
+      "usage": {
+        "prompt_tokens": 1934,
+        "completion_tokens": 55,
+        "total_tokens": 1989
+      },
+      "error": null
+    },
+    {
+      "id": "D10",
+      "category": "answerable",
+      "question": "序号为 1、名称为“主键”的库表要素的英文短名是什么？",
+      "answer": "序号为1、名称为“主键”的库表要素的英文短名是 ID [1]。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0005",
+        "chunk-0201"
+      ],
+      "retrieved_scores": [
+        0.6016,
+        0.5551,
+        0.532
+      ],
+      "usage": {
+        "prompt_tokens": 2051,
+        "completion_tokens": 23,
+        "total_tokens": 2074
+      },
+      "error": null
+    },
+    {
+      "id": "D11",
+      "category": "answerable",
+      "question": "县级财政部门是否还要单独部署和管理预算管理一体化系统应用？",
+      "answer": "不需要。省级财政部门负责本地区一体化系统应用的统建统管和集中部署，用于一体化系统运行的应用服务器全部集中在省级进行集中管理，省级以下财政部门不再单独部署和管理 [1][2]。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0338",
+        "chunk-0340"
+      ],
+      "retrieved_scores": [
+        0.635,
+        0.5999,
+        0.5947
+      ],
+      "usage": {
+        "prompt_tokens": 1641,
+        "completion_tokens": 43,
+        "total_tokens": 1684
+      },
+      "error": null
+    },
+    {
+      "id": "D12",
+      "category": "unanswerable",
+      "question": "员工出差住宿费的报销标准是多少？",
+      "answer": "根据现有资料无法确定答案。资料中仅包含人员信息要素（如变更状态、绩效工资、离休费、退休费等）和单位信息要素（如各类医疗保险缴费比例、经费供给方式等）的数据库表要素定义，未涉及员工出差住宿费报销标准的相关内容。[1][2][3]",
+      "retrieved_ids": [
+        "chunk-0027",
+        "chunk-0018",
+        "chunk-0016"
+      ],
+      "retrieved_scores": [
+        0.3519,
+        0.3454,
+        0.3136
+      ],
+      "usage": {
+        "prompt_tokens": 1904,
+        "completion_tokens": 68,
+        "total_tokens": 1972
+      },
+      "error": null
+    },
+    {
+      "id": "D13",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统的管理员初始密码是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未提及预算管理一体化系统管理员初始密码的任何信息。",
+      "retrieved_ids": [
+        "chunk-0331",
+        "chunk-0330",
+        "chunk-0340"
+      ],
+      "retrieved_scores": [
+        0.4833,
+        0.4363,
+        0.435
+      ],
+      "usage": {
+        "prompt_tokens": 1651,
+        "completion_tokens": 21,
+        "total_tokens": 1672
+      },
+      "error": null
+    },
+    {
+      "id": "D14",
+      "category": "unanswerable",
+      "question": "2026年中央财政赤字率是多少？",
+      "answer": "根据现有资料无法确定答案。资料中仅列出“中央财政赤字”这一要素（库表要素编号BE09303，类型Currency），未给出任何年度（包括2026年）的赤字率数值，也未包含赤字率相关要素或数据[3]。",
+      "retrieved_ids": [
+        "chunk-0153",
+        "chunk-0152",
+        "chunk-0031"
+      ],
+      "retrieved_scores": [
+        0.3332,
+        0.3286,
+        0.3198
+      ],
+      "usage": {
+        "prompt_tokens": 1786,
+        "completion_tokens": 56,
+        "total_tokens": 1842
+      },
+      "error": null
+    },
+    {
+      "id": "D15",
+      "category": "boundary",
+      "question": "预算单位零余额账户的定义是什么？",
+      "answer": "根据现有资料无法确定“预算单位零余额账户”这一名称的定义。资料中只有“单位零余额账户”（单位开设的零余额账户）[2]和“零余额账户”（财政部门和单位在国库集中支付代理银行开设的银行结算账户，用于办理财政资金支付业务并与国库单一账户清算）[2]的说明，没有“预算单位零余额账户”的明确表述。",
+      "retrieved_ids": [
+        "chunk-0256",
+        "chunk-0255",
+        "chunk-0279"
+      ],
+      "retrieved_scores": [
+        0.5954,
+        0.5226,
+        0.4425
+      ],
+      "usage": {
+        "prompt_tokens": 1575,
+        "completion_tokens": 86,
+        "total_tokens": 1661
+      },
+      "error": null
+    }
+  ]
+}

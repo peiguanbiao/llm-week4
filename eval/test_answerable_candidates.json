@@ -1,0 +1,486 @@
+[
+  {
+    "id": "A001",
+    "category": "answerable",
+    "question": "库表要素编号BE10036的名称和类型分别是什么？",
+    "reference_answer": "名称为测算数，类型为Currency。",
+    "evidence_quote": "序号：36；库表要素编号：BE10036；名称：测算数；英文短名：EstAmt；类型：Currency",
+    "evidence_chunks": [
+      "chunk-0106"
+    ],
+    "topic": "测算数要素信息"
+  },
+  {
+    "id": "A002",
+    "category": "answerable",
+    "question": "在“所属省份”代码表中，代码19对应哪个省份？",
+    "reference_answer": "代码19对应广东省。",
+    "evidence_quote": "代码：19；名称：广东省",
+    "evidence_chunks": [
+      "chunk-0311"
+    ],
+    "topic": "所属省份代码"
+  },
+  {
+    "id": "A003",
+    "category": "answerable",
+    "question": "VD11028“验收结果”代码表中，代码2对应的名称是什么？",
+    "reference_answer": "代码2对应的名称是“不通过”。",
+    "evidence_quote": "代码：2；名称：不通过",
+    "evidence_chunks": [
+      "chunk-0294"
+    ],
+    "topic": "验收结果代码"
+  },
+  {
+    "id": "A004",
+    "category": "answerable",
+    "question": "在收入来源代码表中，代码“02”对应的名称是什么？",
+    "reference_answer": "代码“02”对应的名称是非财力补助收入。",
+    "evidence_quote": "代码：02；名称：非财力补助收入",
+    "evidence_chunks": [
+      "chunk-0288"
+    ],
+    "topic": "收入来源代码"
+  },
+  {
+    "id": "A005",
+    "category": "answerable",
+    "question": "财政区划代码中，省全辖汇总代码的3、4位是什么？",
+    "reference_answer": "省全辖汇总代码的3、4位为99。",
+    "evidence_quote": "省全辖汇总代码的3、4位为99（如河北省全辖汇总139900000）",
+    "evidence_chunks": [
+      "chunk-0259"
+    ],
+    "topic": "财政区划代码规则"
+  },
+  {
+    "id": "A006",
+    "category": "answerable",
+    "question": "库表要素“预算年度”的英文短名和类型及长度分别是什么？",
+    "reference_answer": "英文短名是FiscalYear，类型及长度为NString(4)。",
+    "evidence_quote": "名称：预算年度；英文短名：FiscalYear；类型及长度：NString(4)",
+    "evidence_chunks": [
+      "chunk-0005"
+    ],
+    "topic": "预算年度要素属性"
+  },
+  {
+    "id": "A007",
+    "category": "answerable",
+    "question": "VD11036 上报期间类型中，代码3对应的名称是什么？",
+    "reference_answer": "代码3对应的名称是半年期间。",
+    "evidence_quote": "代码：3；名称：半年期间",
+    "evidence_chunks": [
+      "chunk-0295"
+    ],
+    "topic": "上报期间类型代码"
+  },
+  {
+    "id": "A008",
+    "category": "answerable",
+    "question": "涉密数据在密级对等或更高密级的网络、系统或单机中产生、存储或处理时，严禁出现什么情况？",
+    "reference_answer": "严禁高密低流，不能流转到低于涉密信息密级的网络、系统或单机中。",
+    "evidence_quote": "严禁高密低流，不能流转到低于涉密信息密级的网络、系统或单机中。",
+    "evidence_chunks": [
+      "chunk-0348"
+    ],
+    "topic": "涉密数据流转要求"
+  },
+  {
+    "id": "A009",
+    "category": "answerable",
+    "question": "代码集编码VD11024对应的代码集名称是什么？",
+    "reference_answer": "代码集编码VD11024对应的代码集名称是操作方向。",
+    "evidence_quote": "代码集编码：VD11024；代码集名称：操作方向",
+    "evidence_chunks": [
+      "chunk-0220"
+    ],
+    "topic": "代码集名称查询"
+  },
+  {
+    "id": "A010",
+    "category": "answerable",
+    "question": "在结算方式代码表中，代码为6的结算方式名称是什么？",
+    "reference_answer": "代码为6的结算方式名称是转账支票（限额）。",
+    "evidence_quote": "代码：6；名称：转账支票（限额）",
+    "evidence_chunks": [
+      "chunk-0289"
+    ],
+    "topic": "结算方式代码"
+  },
+  {
+    "id": "A011",
+    "category": "answerable",
+    "question": "代码1030224对应的名称是什么？",
+    "reference_answer": "代码1030224对应的名称是“转移支付预算指标在不同地区、科目、项目等之间调剂”。",
+    "evidence_quote": "代码：1030224；名称：转移支付预算指标在不同地区、科目、项目等之间调剂",
+    "evidence_chunks": [
+      "chunk-0321"
+    ],
+    "topic": "预算指标代码名称"
+  },
+  {
+    "id": "A012",
+    "category": "answerable",
+    "question": "在地方政府债务类型代码表中，代码21121对应的名称是什么？",
+    "reference_answer": "代码21121对应的名称是土地储备专项债券。",
+    "evidence_quote": "代码：21121；名称：土地储备专项债券",
+    "evidence_chunks": [
+      "chunk-0264"
+    ],
+    "topic": "地方政府债务类型"
+  },
+  {
+    "id": "A013",
+    "category": "answerable",
+    "question": "库表要素“下发核实机构”的英文短名是什么，其要素说明中列出的机构代码有哪些？",
+    "reference_answer": "英文短名是VerifyDept；机构代码为1-单位，2-部门，3-监管局，4-下级财政。",
+    "evidence_quote": "名称：下发核实机构；英文短名：VerifyDept；类型及长度：NString(1)；要素说明：监控违规核实下发的机构，1-单位，2-部门，3-监管局，4-下级财政",
+    "evidence_chunks": [
+      "chunk-0159"
+    ],
+    "topic": "下发核实机构要素"
+  },
+  {
+    "id": "A014",
+    "category": "answerable",
+    "question": "代码400702对应的名称是什么？",
+    "reference_answer": "代码400702对应的名称是农村宅基地。",
+    "evidence_quote": "代码：400702；名称：农村宅基地",
+    "evidence_chunks": [
+      "chunk-0306"
+    ],
+    "topic": "代码名称对应"
+  },
+  {
+    "id": "A015",
+    "category": "answerable",
+    "question": "一体化系统数据库运维由哪一级财政部门统一负责？",
+    "reference_answer": "一体化系统数据库运维由省级财政部门统一负责。",
+    "evidence_quote": "一体化系统数据库运维由省级财政部门统一负责",
+    "evidence_chunks": [
+      "chunk-0342"
+    ],
+    "topic": "数据库运维责任"
+  },
+  {
+    "id": "A016",
+    "category": "answerable",
+    "question": "库表要素“被投资单位股票代码”的英文短名是什么？",
+    "reference_answer": "被投资单位股票代码的英文短名是InvestedAgencyStockNo。",
+    "evidence_quote": "名称：被投资单位股票代码；英文短名：InvestedAgencyStockNo",
+    "evidence_chunks": [
+      "chunk-0055"
+    ],
+    "topic": "被投资单位股票代码"
+  },
+  {
+    "id": "A017",
+    "category": "answerable",
+    "question": "省级财政部门在数据库集中部署方面负责什么？",
+    "reference_answer": "省级财政部门负责本地区一体化系统数据库的统建统管和集中部署，用于一体化系统运行的数据库服务器全部集中在省级进行集中管理，省级以下财政部门不再单独部署和管理。",
+    "evidence_quote": "省级财政部门负责本地区一体化系统数据库的统建统管和集中部署，用于一体化系统运行的数据库服务器全部集中在省级进行集中管理，省级以下财政部门不再单独部署和管理。",
+    "evidence_chunks": [
+      "chunk-0340"
+    ],
+    "topic": "数据库集中部署"
+  },
+  {
+    "id": "A018",
+    "category": "answerable",
+    "question": "库表要素“退付原因”的英文短名是什么？",
+    "reference_answer": "退付原因的英文短名是PayBackReason。",
+    "evidence_quote": "名称：退付原因；英文短名：PayBackReason",
+    "evidence_chunks": [
+      "chunk-0132"
+    ],
+    "topic": "退付原因英文短名"
+  },
+  {
+    "id": "A019",
+    "category": "answerable",
+    "question": "“工资卡开户银行名称”这一库表要素的类型及长度是什么？",
+    "reference_answer": "GBString(180)。",
+    "evidence_quote": "名称：工资卡开户银行名称；英文短名：SalaCardBankName；类型及长度：GBString(180)",
+    "evidence_chunks": [
+      "chunk-0025"
+    ],
+    "topic": "工资卡开户银行名称类型"
+  },
+  {
+    "id": "A020",
+    "category": "answerable",
+    "question": "代码集编码VD12011对应的代码集名称是什么？",
+    "reference_answer": "代码集编码VD12011对应的代码集名称是财政总会计盈余结余差异类型。",
+    "evidence_quote": "代码集编码：VD12011；代码集名称：财政总会计盈余结余差异类型",
+    "evidence_chunks": [
+      "chunk-0225"
+    ],
+    "topic": "代码集名称查询"
+  },
+  {
+    "id": "A021",
+    "category": "answerable",
+    "question": "库表要素编号BE10044对应的名称和英文短名分别是什么？",
+    "reference_answer": "名称是地方政府债券项目标识代码，英文短名是BondsProcatCode。",
+    "evidence_quote": "序号：44；库表要素编号：BE10044；名称：地方政府债券项目标识代码；英文短名：BondsProcatCode",
+    "evidence_chunks": [
+      "chunk-0107"
+    ],
+    "topic": "BE10044要素名称"
+  },
+  {
+    "id": "A022",
+    "category": "answerable",
+    "question": "代码集编码VD08114对应的代码集名称是什么？",
+    "reference_answer": "代码集编码VD08114对应的代码集名称是还本方式。",
+    "evidence_quote": "序号：78；代码集编码：VD08114；代码集名称：还本方式",
+    "evidence_chunks": [
+      "chunk-0216"
+    ],
+    "topic": "代码集名称查询"
+  },
+  {
+    "id": "A023",
+    "category": "answerable",
+    "question": "库表要素“是否可计价”的要素说明是什么？",
+    "reference_answer": "文物文化资产价值是否可计量。",
+    "evidence_quote": "要素说明：文物文化资产价值是否可计量",
+    "evidence_chunks": [
+      "chunk-0074"
+    ],
+    "topic": "是否可计价说明"
+  },
+  {
+    "id": "A024",
+    "category": "answerable",
+    "question": "库表要素“监控方式”的英文短名是什么？",
+    "reference_answer": "监控方式的英文短名是FiType。",
+    "evidence_quote": "名称：监控方式；英文短名：FiType",
+    "evidence_chunks": [
+      "chunk-0176"
+    ],
+    "topic": "监控方式英文短名"
+  },
+  {
+    "id": "A025",
+    "category": "answerable",
+    "question": "在归档状态代码表中，代码“20”对应的名称和说明分别是什么？",
+    "reference_answer": "代码“20”的名称是“待归档”，说明是“会计资料组卷后”。",
+    "evidence_quote": "代码：20；名称：待归档；说明：会计资料组卷后",
+    "evidence_chunks": [
+      "chunk-0320"
+    ],
+    "topic": "归档状态代码"
+  },
+  {
+    "id": "A026",
+    "category": "answerable",
+    "question": "VD08101“单位经费保障方式”中，代码4对应的名称是什么？",
+    "reference_answer": "代码4对应的名称是自收自支。",
+    "evidence_quote": "代码：4；名称：自收自支；说明：不靠财政供应经费的预算单位。",
+    "evidence_chunks": [
+      "chunk-0262"
+    ],
+    "topic": "单位经费保障方式"
+  },
+  {
+    "id": "A027",
+    "category": "answerable",
+    "question": "库表要素编号BE14030对应的名称是什么？",
+    "reference_answer": "财政总会计科目代码。",
+    "evidence_quote": "序号：30；库表要素编号：BE14030；名称：财政总会计科目代码",
+    "evidence_chunks": [
+      "chunk-0197"
+    ],
+    "topic": "库表要素名称"
+  },
+  {
+    "id": "A028",
+    "category": "answerable",
+    "question": "阶段性项目的实施周期原则上不超过多少年？",
+    "reference_answer": "阶段性项目的实施周期原则上不超过5年，同级财政部门另有规定的除外。",
+    "evidence_quote": "阶段性项目的实施周期原则上不超过5年，同级财政部门另有规定的除外。",
+    "evidence_chunks": [
+      "chunk-0279"
+    ],
+    "topic": "阶段性项目实施周期"
+  },
+  {
+    "id": "A029",
+    "category": "answerable",
+    "question": "旬代码中，代码2对应的名称和说明分别是什么？",
+    "reference_answer": "代码2对应的名称是中旬，说明是每月的11日至20日。",
+    "evidence_quote": "代码：2；名称：中旬；说明：每月的11日至20日",
+    "evidence_chunks": [
+      "chunk-0227"
+    ],
+    "topic": "旬代码"
+  },
+  {
+    "id": "A030",
+    "category": "answerable",
+    "question": "库表要素“上年代码”的要素说明是什么？",
+    "reference_answer": "上年组织机构代码+上年报表小类代码。",
+    "evidence_quote": "要素说明：上年组织机构代码+上年报表小类代码",
+    "evidence_chunks": [
+      "chunk-0207"
+    ],
+    "topic": "上年代码要素说明"
+  },
+  {
+    "id": "A031",
+    "category": "answerable",
+    "question": "库表要素“权属人”的英文短名和类型及长度分别是什么？",
+    "reference_answer": "英文短名是Owner，类型及长度为GBString(300)。",
+    "evidence_quote": "名称：权属人；英文短名：Owner；类型及长度：GBString(300)",
+    "evidence_chunks": [
+      "chunk-0067"
+    ],
+    "topic": "权属人要素属性"
+  },
+  {
+    "id": "A032",
+    "category": "answerable",
+    "question": "库表要素“运营期限”的英文短名和类型分别是什么？",
+    "reference_answer": "英文短名是OperatPeriod，类型是NString(8)。",
+    "evidence_quote": "名称：运营期限；英文短名：OperatPeriod；类型：NString(8)",
+    "evidence_chunks": [
+      "chunk-0103"
+    ],
+    "topic": "运营期限要素"
+  },
+  {
+    "id": "A033",
+    "category": "answerable",
+    "question": "在公共信息代码表中，代码“036”对应的名称是什么？",
+    "reference_answer": "代码“036”对应的名称是澳大利亚。",
+    "evidence_quote": "代码：036；名称：澳大利亚",
+    "evidence_chunks": [
+      "chunk-0229"
+    ],
+    "topic": "公共信息代码表"
+  },
+  {
+    "id": "A034",
+    "category": "answerable",
+    "question": "在VD02012变更状态代码表中，代码3对应的名称是什么？",
+    "reference_answer": "代码3对应的名称是删除。",
+    "evidence_quote": "代码：3；名称：删除",
+    "evidence_chunks": [
+      "chunk-0244"
+    ],
+    "topic": "变更状态代码"
+  },
+  {
+    "id": "A035",
+    "category": "answerable",
+    "question": "库表要素“累计折旧/摊销”的要素说明是什么？",
+    "reference_answer": "资产累计折旧/摊销的金额，累计折旧/摊销为各月计提折旧/摊销值之和。",
+    "evidence_quote": "要素说明：资产累计折旧/摊销的金额，累计折旧/摊销为各月计提折旧/摊销值之和",
+    "evidence_chunks": [
+      "chunk-0072"
+    ],
+    "topic": "累计折旧/摊销说明"
+  },
+  {
+    "id": "A036",
+    "category": "answerable",
+    "question": "《预算管理一体化系统技术标准》变更申请数据库表变更明细表（附表3）中，表变更说明在新增和修改时分别应说明什么？",
+    "reference_answer": "新增时说明表的功能与作用，修改时说明修改的原因。",
+    "evidence_quote": "表变更说明:新增时候说明表的功能与作用，修改时说明修改的原因",
+    "evidence_chunks": [
+      "chunk-0363"
+    ],
+    "topic": "表变更说明要求"
+  },
+  {
+    "id": "A037",
+    "category": "answerable",
+    "question": "库表要素“起分销日”的要素说明是什么？",
+    "reference_answer": "承销商开始分销债券的日期。",
+    "evidence_quote": "要素说明：承销商开始分销债券的日期",
+    "evidence_chunks": [
+      "chunk-0137"
+    ],
+    "topic": "起分销日说明"
+  },
+  {
+    "id": "A038",
+    "category": "answerable",
+    "question": "地方政府债务信息要素中，序号为20的要素名称是什么？",
+    "reference_answer": "资金用途。",
+    "evidence_quote": "序号：20；库表要素编号：BE09220；名称：资金用途",
+    "evidence_chunks": [
+      "chunk-0036"
+    ],
+    "topic": "地方政府债务要素名称"
+  },
+  {
+    "id": "A039",
+    "category": "answerable",
+    "question": "代码21123对应的债券名称是什么？",
+    "reference_answer": "代码21123对应的名称是棚改专项债券。",
+    "evidence_quote": "代码：21123；名称：棚改专项债券",
+    "evidence_chunks": [
+      "chunk-0265"
+    ],
+    "topic": "债券代码名称"
+  },
+  {
+    "id": "A040",
+    "category": "answerable",
+    "question": "库表要素“兑付日”的要素说明是什么？",
+    "reference_answer": "债券到期兑付的日期。",
+    "evidence_quote": "名称：兑付日；英文短名：CashDate；类型及长度：Date；要素说明：债券到期兑付的日期",
+    "evidence_chunks": [
+      "chunk-0180"
+    ],
+    "topic": "兑付日要素说明"
+  },
+  {
+    "id": "A041",
+    "category": "answerable",
+    "question": "库表要素“发行场所”的英文短名是什么？",
+    "reference_answer": "发行场所的英文短名是IssuePlace。",
+    "evidence_quote": "名称：发行场所；英文短名：IssuePlace",
+    "evidence_chunks": [
+      "chunk-0181"
+    ],
+    "topic": "发行场所英文短名"
+  },
+  {
+    "id": "A042",
+    "category": "answerable",
+    "question": "库表要素“建筑面积”的要素说明是什么？",
+    "reference_answer": "建筑物各层水平面积的总和。",
+    "evidence_quote": "名称：建筑面积；英文短名：StructureArea；类型及长度：Decimal(15,4)；要素说明：建筑物各层水平面积的总和",
+    "evidence_chunks": [
+      "chunk-0045"
+    ],
+    "topic": "建筑面积要素说明"
+  },
+  {
+    "id": "A043",
+    "category": "answerable",
+    "question": "代码003003005001对应的名称是什么？",
+    "reference_answer": "代码003003005001对应的名称是小学。",
+    "evidence_quote": "代码：003003005001；名称：小学",
+    "evidence_chunks": [
+      "chunk-0272"
+    ],
+    "topic": "项目信息代码名称"
+  },
+  {
+    "id": "A044",
+    "category": "answerable",
+    "question": "资产信息卡分类代码的英文短名是什么？",
+    "reference_answer": "资产信息卡分类代码的英文短名是FixedAssetCategoryCode。",
+    "evidence_quote": "名称：资产信息卡分类代码；英文短名：FixedAssetCategoryCode",
+    "evidence_chunks": [
+      "chunk-0049"
+    ],
+    "topic": "资产信息卡分类代码"
+  }
+]

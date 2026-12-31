@@ -1,0 +1,52 @@
+import json
+from datetime import datetime
+from pathlib import Path
+
+from rag_qa_parent_child import answer_parent_child
+
+BASE = Path(__file__).parent
+TEST_SET = BASE / "eval" / "test_set_50.json"
+OUT = BASE / "eval" / "results" / "test50_parent_child_answers.json"
+
+items = json.loads(TEST_SET.read_text(encoding="utf-8"))
+results = []
+
+for item in items:
+    print("=" * 70)
+    print(item["id"], item["category"], item["question"], flush=True)
+    try:
+        result = answer_parent_child(item["question"], verbose=False)
+        results.append({
+            "id": item["id"],
+            "category": item["category"],
+            "question": item["question"],
+            "answer": result["answer"],
+            "retrieved_ids": [hit["id"] for hit in result["hits"]],
+            "vector_rank": [hit["vector_rank"] for hit in result["hits"]],
+            "keyword_rank": [hit["keyword_rank"] for hit in result["hits"]],
+            "child_rank": [hit["child_rank"] for hit in result["hits"]],
+            "best_child_ids": [hit["best_child_id"] for hit in result["hits"]],
+            "rrf_scores": [round(hit["rrf_score"], 6) for hit in result["hits"]],
+            "usage": result["usage"],
+            "error": None,
+        })
+        print(result["answer"])
+    except Exception as exc:
+        results.append({
+            "id": item["id"],
+            "category": item["category"],
+            "question": item["question"],
+            "answer": None,
+            "error": repr(exc),
+        })
+        print("ERROR:", repr(exc))
+
+OUT.parent.mkdir(parents=True, exist_ok=True)
+payload = {
+    "created_at": datetime.now().isoformat(timespec="seconds"),
+    "label": "test50_parent_child",
+    "retrieval": "three-way RRF: parent-vector top20 + parent-BM25 top20 + child-record BM25 (best per parent)",
+    "results": results,
+}
+OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+print("\nsaved:", OUT)

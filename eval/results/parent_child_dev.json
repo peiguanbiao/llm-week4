@@ -1,0 +1,637 @@
+{
+  "created_at": "2026-12-31T15:27:24",
+  "label": "parent_child_dev",
+  "retrieval": "three-way RRF: parent-vector top20 + parent-BM25 top20 + child-record BM25 (best per parent)",
+  "results": [
+    {
+      "id": "D01",
+      "category": "answerable",
+      "question": "数据库表要素是什么？",
+      "answer": "根据资料，数据库表要素是对数据库表字段进行整理、去重形成的库表要素，并从值域、要素说明、参考来源等方面对数据库表字段进行细化说明 [1]。其中“公共信息要素”用于描述具有全局性、公用型特点的数据库表要素（例如财政区划、主键等）[1]。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0005",
+        "chunk-0212"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        5
+      ],
+      "keyword_rank": [
+        1,
+        3,
+        4
+      ],
+      "child_rank": [
+        1,
+        11,
+        20
+      ],
+      "best_child_ids": [
+        "r00001",
+        "r00036",
+        "r01435"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.046087,
+        0.04351
+      ],
+      "usage": {
+        "prompt_tokens": 2142,
+        "completion_tokens": 72,
+        "total_tokens": 2214
+      },
+      "error": null
+    },
+    {
+      "id": "D02",
+      "category": "answerable",
+      "question": "数据库表要素属性中的“序号”有什么用途？",
+      "answer": "根据资料1，数据库表要素属性中的“序号”用于对应库表要素编号对库表要素进行依次排序 [1]。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0005",
+        "chunk-0354"
+      ],
+      "vector_rank": [
+        1,
+        4,
+        null
+      ],
+      "keyword_rank": [
+        1,
+        null,
+        9
+      ],
+      "child_rank": [
+        1,
+        10,
+        7
+      ],
+      "best_child_ids": [
+        "r00002",
+        "r00036",
+        "r05726"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.029911,
+        0.029418
+      ],
+      "usage": {
+        "prompt_tokens": 2155,
+        "completion_tokens": 28,
+        "total_tokens": 2183
+      },
+      "error": null
+    },
+    {
+      "id": "D03",
+      "category": "answerable",
+      "question": "零余额账户是什么？",
+      "answer": "零余额账户是财政部门和单位在国库集中支付代理银行开设的银行结算账户，用于办理财政资金支付业务并与国库单一账户清算 [1]。",
+      "retrieved_ids": [
+        "chunk-0255",
+        "chunk-0256",
+        "chunk-0079"
+      ],
+      "vector_rank": [
+        3,
+        1,
+        7
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        4
+      ],
+      "child_rank": [
+        1,
+        4,
+        8
+      ],
+      "best_child_ids": [
+        "r02904",
+        "r02906",
+        "r00514"
+      ],
+      "rrf_scores": [
+        0.04866,
+        0.048147,
+        0.045256
+      ],
+      "usage": {
+        "prompt_tokens": 1688,
+        "completion_tokens": 33,
+        "total_tokens": 1721
+      },
+      "error": null
+    },
+    {
+      "id": "D04",
+      "category": "answerable",
+      "question": "单位零余额账户和财政零余额账户分别由谁开设？",
+      "answer": "单位零余额账户由单位开设 [1]；财政零余额账户由财政部门开设 [1]。",
+      "retrieved_ids": [
+        "chunk-0255",
+        "chunk-0256",
+        "chunk-0257"
+      ],
+      "vector_rank": [
+        3,
+        1,
+        2
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        5
+      ],
+      "child_rank": [
+        1,
+        4,
+        10
+      ],
+      "best_child_ids": [
+        "r02904",
+        "r02917",
+        "r02930"
+      ],
+      "rrf_scores": [
+        0.04866,
+        0.048147,
+        0.045799
+      ],
+      "usage": {
+        "prompt_tokens": 1717,
+        "completion_tokens": 21,
+        "total_tokens": 1738
+      },
+      "error": null
+    },
+    {
+      "id": "D05",
+      "category": "answerable",
+      "question": "支付方式代码表中，国库集中支付的说明是什么？",
+      "answer": "根据资料2，VD11003支付方式代码表中，代码1“国库集中支付”的说明是：代理银行根据财政部门或单位发送的支付指令通过财政零余额账户或单位零余额账户将资金支付到收款人后，与国库单一账户进行资金清算。[2]",
+      "retrieved_ids": [
+        "chunk-0163",
+        "chunk-0290",
+        "chunk-0164"
+      ],
+      "vector_rank": [
+        3,
+        8,
+        4
+      ],
+      "keyword_rank": [
+        6,
+        5,
+        10
+      ],
+      "child_rank": [
+        13,
+        10,
+        13
+      ],
+      "best_child_ids": [
+        "r01063",
+        "r03850",
+        "r01063"
+      ],
+      "rrf_scores": [
+        0.044723,
+        0.044376,
+        0.043609
+      ],
+      "usage": {
+        "prompt_tokens": 1947,
+        "completion_tokens": 61,
+        "total_tokens": 2008
+      },
+      "error": null
+    },
+    {
+      "id": "D06",
+      "category": "answerable",
+      "question": "预算管理一体化系统的可用性指标要求是多少？",
+      "answer": "根据资料，预算管理一体化系统的系统可用性指标要求为≥99.6% [2]。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0333",
+        "chunk-0356"
+      ],
+      "vector_rank": [
+        3,
+        5,
+        16
+      ],
+      "keyword_rank": [
+        1,
+        12,
+        2
+      ],
+      "child_rank": [
+        6,
+        1,
+        10
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05529",
+        "r05740"
+      ],
+      "rrf_scores": [
+        0.047418,
+        0.045667,
+        0.043573
+      ],
+      "usage": {
+        "prompt_tokens": 1694,
+        "completion_tokens": 21,
+        "total_tokens": 1715
+      },
+      "error": null
+    },
+    {
+      "id": "D07",
+      "category": "answerable",
+      "question": "系统对 RPO 和 RTO 的要求分别是多少？",
+      "answer": "根据资料1，系统要求 RPO≤0.5小时，RTO≤2小时 [1]。其中 RTO 指在非灾难情况下，故障恢复前最大可接受的 IT 系统服务中断时间；RPO 指当灾难或紧急事件发生时，数据可以恢复到的时间点 [1]。",
+      "retrieved_ids": [
+        "chunk-0333",
+        "chunk-0332",
+        "chunk-0335"
+      ],
+      "vector_rank": [
+        1,
+        9,
+        null
+      ],
+      "keyword_rank": [
+        1,
+        16,
+        2
+      ],
+      "child_rank": [
+        1,
+        26,
+        3
+      ],
+      "best_child_ids": [
+        "r05532",
+        "r05520",
+        "r05558"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.039279,
+        0.032002
+      ],
+      "usage": {
+        "prompt_tokens": 1752,
+        "completion_tokens": 64,
+        "total_tokens": 1816
+      },
+      "error": null
+    },
+    {
+      "id": "D08",
+      "category": "answerable",
+      "question": "前台普通页面和复杂查询页面的响应时间分别有什么要求？",
+      "answer": "根据资料1，前台普通页面响应时间应小于3秒，复杂查询页面响应时间应小于5秒 [1]。",
+      "retrieved_ids": [
+        "chunk-0333",
+        "chunk-0334",
+        "chunk-0339"
+      ],
+      "vector_rank": [
+        1,
+        4,
+        6
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        3
+      ],
+      "child_rank": [
+        1,
+        3,
+        13
+      ],
+      "best_child_ids": [
+        "r05533",
+        "r05551",
+        "r05580"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.047627,
+        0.044723
+      ],
+      "usage": {
+        "prompt_tokens": 1748,
+        "completion_tokens": 26,
+        "total_tokens": 1774
+      },
+      "error": null
+    },
+    {
+      "id": "D09",
+      "category": "answerable",
+      "question": "哪些数据应标记为机密、秘密？哪些应标记为内部或公开？",
+      "answer": "根据资料，涉及国家秘密的数据（涉密数据）根据涉密程度应分别标记为机密、秘密；不涉及国家秘密的数据（非密数据）应标记为内部或公开 [2]。",
+      "retrieved_ids": [
+        "chunk-0348",
+        "chunk-0347",
+        "chunk-0351"
+      ],
+      "vector_rank": [
+        1,
+        7,
+        3
+      ],
+      "keyword_rank": [
+        3,
+        1,
+        8
+      ],
+      "child_rank": [
+        2,
+        1,
+        9
+      ],
+      "best_child_ids": [
+        "r05653",
+        "r05644",
+        "r05694"
+      ],
+      "rrf_scores": [
+        0.048395,
+        0.047712,
+        0.045072
+      ],
+      "usage": {
+        "prompt_tokens": 1985,
+        "completion_tokens": 43,
+        "total_tokens": 2028
+      },
+      "error": null
+    },
+    {
+      "id": "D10",
+      "category": "answerable",
+      "question": "序号为 1、名称为“主键”的库表要素的英文短名是什么？",
+      "answer": "序号为1、名称为“主键”的库表要素，其英文短名是 ID [1]。",
+      "retrieved_ids": [
+        "chunk-0001",
+        "chunk-0005",
+        "chunk-0006"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        8
+      ],
+      "keyword_rank": [
+        1,
+        6,
+        11
+      ],
+      "child_rank": [
+        1,
+        13,
+        6
+      ],
+      "best_child_ids": [
+        "r00011",
+        "r00040",
+        "r00051"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.044979,
+        0.043942
+      ],
+      "usage": {
+        "prompt_tokens": 2132,
+        "completion_tokens": 24,
+        "total_tokens": 2156
+      },
+      "error": null
+    },
+    {
+      "id": "D11",
+      "category": "answerable",
+      "question": "县级财政部门是否还要单独部署和管理预算管理一体化系统应用？",
+      "answer": "不需要。省级财政部门负责本地区一体化系统应用的统建统管和集中部署，用于一体化系统运行的应用服务器全部集中在省级进行集中管理，省级以下财政部门不再单独部署和管理 [1][2]。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0338",
+        "chunk-0336"
+      ],
+      "vector_rank": [
+        1,
+        2,
+        5
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        3
+      ],
+      "child_rank": [
+        1,
+        1,
+        2
+      ],
+      "best_child_ids": [
+        "r05572",
+        "r05572",
+        "r05566"
+      ],
+      "rrf_scores": [
+        0.04918,
+        0.048652,
+        0.047387
+      ],
+      "usage": {
+        "prompt_tokens": 1628,
+        "completion_tokens": 43,
+        "total_tokens": 1671
+      },
+      "error": null
+    },
+    {
+      "id": "D12",
+      "category": "unanswerable",
+      "question": "员工出差住宿费的报销标准是多少？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“出差住宿费报销标准”相关内容，仅涉及单位信息要素、标准变更机制及预算资金代码等，缺少差旅费报销标准的相关规定。",
+      "retrieved_ids": [
+        "chunk-0017",
+        "chunk-0357",
+        "chunk-0280"
+      ],
+      "vector_rank": [
+        4,
+        16,
+        null
+      ],
+      "keyword_rank": [
+        9,
+        18,
+        1
+      ],
+      "child_rank": [
+        27,
+        15,
+        2
+      ],
+      "best_child_ids": [
+        "r00137",
+        "r05744",
+        "r03618"
+      ],
+      "rrf_scores": [
+        0.041612,
+        0.039312,
+        0.032522
+      ],
+      "usage": {
+        "prompt_tokens": 1723,
+        "completion_tokens": 44,
+        "total_tokens": 1767
+      },
+      "error": null
+    },
+    {
+      "id": "D13",
+      "category": "unanswerable",
+      "question": "预算管理一体化系统的管理员初始密码是什么？",
+      "answer": "根据现有资料无法确定答案。资料中未出现“管理员初始密码”的相关内容，仅涉及应用部署、数据库部署、数据标准管控等要求，没有关于系统管理员账号或初始密码的规定。",
+      "retrieved_ids": [
+        "chunk-0337",
+        "chunk-0330",
+        "chunk-0340"
+      ],
+      "vector_rank": [
+        10,
+        2,
+        3
+      ],
+      "keyword_rank": [
+        3,
+        12,
+        15
+      ],
+      "child_rank": [
+        5,
+        16,
+        19
+      ],
+      "best_child_ids": [
+        "r05570",
+        "r05491",
+        "r05590"
+      ],
+      "rrf_scores": [
+        0.045543,
+        0.043176,
+        0.041865
+      ],
+      "usage": {
+        "prompt_tokens": 1673,
+        "completion_tokens": 43,
+        "total_tokens": 1716
+      },
+      "error": null
+    },
+    {
+      "id": "D14",
+      "category": "unanswerable",
+      "question": "2026年中央财政赤字率是多少？",
+      "answer": "根据现有资料无法确定答案。资料1中仅出现“中央财政赤字”（BE09303，类型为Currency）和“国债负担率”（国债余额占国内生产总值的比例）等要素，未出现“赤字率”这一名称，也未给出2026年中央财政赤字率的具体数值[1]。",
+      "retrieved_ids": [
+        "chunk-0031",
+        "chunk-0284",
+        "chunk-0303"
+      ],
+      "vector_rank": [
+        3,
+        5,
+        6
+      ],
+      "keyword_rank": [
+        1,
+        2,
+        3
+      ],
+      "child_rank": [
+        1,
+        2,
+        4
+      ],
+      "best_child_ids": [
+        "r00223",
+        "r03673",
+        "r04309"
+      ],
+      "rrf_scores": [
+        0.04866,
+        0.047643,
+        0.04665
+      ],
+      "usage": {
+        "prompt_tokens": 1760,
+        "completion_tokens": 66,
+        "total_tokens": 1826
+      },
+      "error": null
+    },
+    {
+      "id": "D15",
+      "category": "boundary",
+      "question": "预算单位零余额账户的定义是什么？",
+      "answer": "根据现有资料无法确定“预算单位零余额账户”的定义。资料中未出现“预算单位零余额账户”这一名称，无法确认其与资料中相近名称的关系。资料中实际出现的相近名称及定义如下：\n\n- **零余额账户**：财政部门和单位在国库集中支付代理银行开设的银行结算账户，用于办理财政资金支付业务并与国库单一账户清算 [1]。\n- **单位零余额账户**：单位开设的零余额账户 [1]。\n- **财政零余额账户**：财政部门开设的零余额账户 [1]。\n- **乡镇零余额账户**：乡镇视同县级所属单位开展国库集中支付制度改革的，乡级财政可按照县级财政部门要求在代理银行开设一个乡镇零余额账户，用于财政资金支付业务并与县级国库单一账户清算 [1][2]。",
+      "retrieved_ids": [
+        "chunk-0255",
+        "chunk-0256",
+        "chunk-0079"
+      ],
+      "vector_rank": [
+        2,
+        1,
+        20
+      ],
+      "keyword_rank": [
+        1,
+        3,
+        4
+      ],
+      "child_rank": [
+        1,
+        4,
+        8
+      ],
+      "best_child_ids": [
+        "r02904",
+        "r02917",
+        "r00514"
+      ],
+      "rrf_scores": [
+        0.048916,
+        0.047891,
+        0.042831
+      ],
+      "usage": {
+        "prompt_tokens": 1691,
+        "completion_tokens": 175,
+        "total_tokens": 1866
+      },
+      "error": null
+    }
+  ]
+}

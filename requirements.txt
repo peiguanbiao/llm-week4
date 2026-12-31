@@ -1,0 +1,5 @@
+fastembed==0.10.0
+numpy==2.6.0
+openai==2.54.0
+python-dotenv==1.2.5
+psycopg[binary]==3.3.11
